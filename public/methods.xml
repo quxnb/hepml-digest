@@ -8,7 +8,56 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:31:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:32:57 +0000</lastBuildDate>
+    <item>
+      <title>Rethinking Early Stopping: Refine, Then Calibrate</title>
+      <link>https://arxiv.org/abs/2501.19195</link>
+      <description>校准与不确定度方法可迁移至HEP分类器，但未在中微子或HEP任务验证</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;方法雷达&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;提出校准-精炼误差的变分分解，分析早停选择偏差，训练时最小化精炼误差、事后校准&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.55；&lt;strong&gt;证据等级：&lt;/strong&gt;transferable&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;校准与不确定度方法可迁移至HEP分类器，但未在中微子或HEP任务验证&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2501.19195"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2501.19195+Rethinking+Early+Stopping%3A+Refine%2C+Then+Calibrate&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2501.19195%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2501.19195%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2501.19195%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9A%E6%96%B9%E6%B3%95%E9%9B%B7%E8%BE%BE%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.55%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Atransferable%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · cs.AI, cs.LG&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2501.19195:hepml-v1</guid>
+      <category>cs.AI</category>
+      <category>cs.LG</category>
+      <category>track:method_radar</category>
+      <category>分类器训练与模型选择</category>
+      <category>校准与不确定度量化</category>
+      <category>系统误差处理</category>
+      <pubDate>Fri, 31 Jan 2025 15:03:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Naive and honest critical values for simulation-based tests with nuisance parameters</title>
+      <link>https://arxiv.org/abs/2612.03703</link>
+      <description>统计方法对HEP模拟基推断有明确迁移价值，但未在HEP任务验证</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;方法雷达&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;有限模拟预算下含冗余参数的模拟基检验临界值校准理论，分析朴素分位数估计的尺寸偏差与自适应树方法&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.62；&lt;strong&gt;证据等级：&lt;/strong&gt;transferable&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;统计方法对HEP模拟基推断有明确迁移价值，但未在HEP任务验证&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.03703"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2612.03703+Naive+and+honest+critical+values+for+simulation-based+tests+with+nuisance+parame&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2612.03703%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2612.03703%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2612.03703%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9A%E6%96%B9%E6%B3%95%E9%9B%B7%E8%BE%BE%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.62%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Atransferable%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · math.ST, stat.ME, stat.ML, stat.TH&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2612.03703:hepml-v1</guid>
+      <category>math.ST</category>
+      <category>stat.ME</category>
+      <category>stat.ML</category>
+      <category>stat.TH</category>
+      <category>track:method_radar</category>
+      <category>冗余参数处理</category>
+      <category>无似然推断</category>
+      <category>模拟基推断</category>
+      <category>系统误差与统计检验校准</category>
+      <pubDate>Wed, 02 Dec 2026 12:06:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nonparametric Goodness-of-fit Testing under Covariate Shift</title>
+      <link>https://arxiv.org/abs/2608.04860</link>
+      <description>协变量偏移加自助法校准对HEP域偏移与不确定度量化有迁移价值，但摘要未提HEP应用。</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;方法雷达&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;协变量偏移下的非参数拟合优度检验：截断重要性加权核岭回归加乘子自助法构造置信集&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.55；&lt;strong&gt;证据等级：&lt;/strong&gt;transferable&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;协变量偏移加自助法校准对HEP域偏移与不确定度量化有迁移价值，但摘要未提HEP应用。&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2608.04860"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2608.04860+Nonparametric+Goodness-of-fit+Testing+under+Covariate+Shift&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2608.04860%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2608.04860%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9A2608.04860%3Av1%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9A%E6%96%B9%E6%B3%95%E9%9B%B7%E8%BE%BE%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.55%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Atransferable%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · cs.LG, math.ST, stat.ME, stat.ML, stat.TH&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2608.04860:hepml-v1</guid>
+      <category>cs.LG</category>
+      <category>math.ST</category>
+      <category>stat.ME</category>
+      <category>stat.ML</category>
+      <category>stat.TH</category>
+      <category>track:method_radar</category>
+      <category>域偏移校正</category>
+      <category>拟合优度检验</category>
+      <category>系统误差处理</category>
+      <category>置信区间与不确定度量化</category>
+      <pubDate>Thu, 06 Aug 2026 04:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Minimax-Optimal Kernel Two-sample Testing in Sub-quadratic Time</title>
       <link>https://arxiv.org/abs/2612.05470</link>
@@ -615,7 +664,7 @@
       <title>Search for Coincidences between IceCube Sub-TeV Neutrinos and Sub-Threshold Gravitational Wave Events in the LIGO-Virgo-KAGRA Third Observing Run</title>
       <link>https://arxiv.org/abs/2611.41349</link>
       <description>直接报告IceCube亚TeV中微子与引力波符合的实测搜索结果及上限，属重要实验测量</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;方法雷达&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用IceCube亚TeV全味中微子样本，对103个亚阈值引力波候选体做时间窗符合搜索，采用非分箱最大似然评估统计显著性并给出通量上限&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.93；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接报告IceCube亚TeV中微子与引力波符合的实测搜索结果及上限，属重要实验测量&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (submitter)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.41349"&gt;论文页面&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/3237237"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2611.41349+Search+for+Coincidences+between+IceCube+Sub-TeV+Neutrinos+and+Sub-Threshold+Grav&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2611.41349%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2611.41349%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2611.41349%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9A%E6%96%B9%E6%B3%95%E9%9B%B7%E8%BE%BE%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.93%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · astro-ph.HE, inspire:Astrophysics&lt;/p&gt;</content:encoded>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;方法雷达&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用IceCube亚TeV全味中微子样本，对103个亚阈值引力波候选体做时间窗符合搜索，采用非分箱最大似然评估统计显著性并给出通量上限&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.93；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接报告IceCube亚TeV中微子与引力波符合的实测搜索结果及上限，属重要实验测量&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (submitter)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法总结（摘要分析）：&lt;/strong&gt;该文利用IceCube归档的亚TeV全味中微子样本，对LIGO-Virgo-KAGRA第三观测运行中103个p_astro≥0.1的亚阈值引力波候选体开展1000 s时间窗的目录符合搜索，采用非分箱最大似然评估时空符合显著性。最显著符合来自双黑洞并合，试次校正前p=0.04%，校正后无显著符合。作者给出O(10–100) GeV能段1–10 GeV cm^-2的通量上限。&lt;/p&gt;&lt;h4&gt;摘要中报告的结论&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;基于IceCube归档亚TeV全味中微子样本与公开GW目录，对103个p_astro≥0.1的亚阈值GW候选体进行符合搜索，候选体混合致密双星并合与GW burst-like触发。&lt;/li&gt;&lt;li&gt;搜索采用1000 s时间窗，并用非分箱最大似然方法评估时空符合的统计显著性。&lt;/li&gt;&lt;li&gt;最显著符合的试次校正前p值为0.04%，对应一个双黑洞并合候选体。&lt;/li&gt;&lt;li&gt;经试次校正后，未发现统计显著的中微子-GW符合。&lt;/li&gt;&lt;li&gt;报告了O(10–100) GeV中微子能段内来自所跟踪亚阈值GW源的通量上限，范围为1–10 GeV cm^-2。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;对高能实验物理的潜在帮助&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;可设想将非分箱最大似然扩展为神经似然比或ML辅助的似然比检验，用于多信使时空符合搜索，但需在同一试次校正框架下验证。&lt;/li&gt;&lt;li&gt;可设想用集合模型或图神经网络融合GW候选特征、中微子事件拓扑与到达时间，以区分混合源类并改进候选排序；此为迁移设想，非论文已验证。&lt;/li&gt;&lt;li&gt;p_astro加权、分层背景估计、试次校正与上限计算等统计流程可迁移至其他多信使符合分析。&lt;/li&gt;&lt;li&gt;可设想用异常检测或自监督表示学习辅助低能中微子事件选择，但需检查其对能量响应和样本选择的影响。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;迁移风险&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;摘要未说明系统误差、背景估计、nuisance参数、负权事件、探测器校准与能量响应的具体处理，需查阅全文确认；不能据此断言未处理。&lt;/li&gt;&lt;li&gt;低能中微子样本的simulation-to-data shift可能影响ML似然比或事件选择的外推，需数据驱动校验。&lt;/li&gt;&lt;li&gt;ML模型可能引入与p_astro、源类或GW触发管道相关的选择偏差，并影响多重比较下的显著性。&lt;/li&gt;&lt;li&gt;103个候选体与时间窗扫描带来的试次校正和背景尾部估计不确定性是主要统计风险。&lt;/li&gt;&lt;li&gt;在线多信使follow-up中ML推理延迟与IceCube探测器几何/时间校准关联需单独评估；摘要未涉及在线部署。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;最小验证方案：&lt;/strong&gt;在相同候选体与时间窗定义下复现非分箱似然基线，用时间打乱/伪GW事件构建背景并校准p值与试次校正；将ML辅助排序或似然比与基线在同一盲化流程中比较，报告增益及系统误差注入结果；对低能样本做simulation-to-data closure、能量响应与选择偏差检查，并评估推理延迟。&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.41349"&gt;论文页面&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/3237237"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2611.41349+Search+for+Coincidences+between+IceCube+Sub-TeV+Neutrinos+and+Sub-Threshold+Grav&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2611.41349%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2611.41349%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2611.41349%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9A%E6%96%B9%E6%B3%95%E9%9B%B7%E8%BE%BE%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.93%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · astro-ph.HE, inspire:Astrophysics&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">arxiv:2611.41349:hepml-v1</guid>
       <category>astro-ph.HE</category>
       <category>inspire:Astrophysics</category>
@@ -1504,36 +1553,6 @@
       <category>拓扑分类(Np/0p)</category>
       <category>重整权重与联合拟合</category>
       <pubDate>Wed, 16 Sep 2026 05:27:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Reliable conformal novelty detection at the decision boundary</title>
-      <link>https://arxiv.org/abs/2601.02610</link>
-      <description>共形新异检测与边界FDR控制可迁移至高能异常检测，未在HEP验证</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;方法雷达&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;基于共形p值与BH过程的边界新颖性检测及bFDR控制方法&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.55；&lt;strong&gt;证据等级：&lt;/strong&gt;transferable&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;共形新异检测与边界FDR控制可迁移至高能异常检测，未在HEP验证&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2601.02610"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2601.02610+Reliable+conformal+novelty+detection+at+the+decision+boundary&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2601.02610%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2601.02610%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9A2601.02610%3Av1%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9A%E6%96%B9%E6%B3%95%E9%9B%B7%E8%BE%BE%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.55%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Atransferable%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · stat.ME, stat.ML&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">arxiv:2601.02610:hepml-v1</guid>
-      <category>stat.ME</category>
-      <category>stat.ML</category>
-      <category>track:method_radar</category>
-      <category>多重检验校正</category>
-      <category>异常检测</category>
-      <category>无似然统计推断</category>
-      <category>背景估计</category>
-      <pubDate>Fri, 21 Aug 2026 04:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>probly: Uncertainty-Aware Machine Learning</title>
-      <link>https://arxiv.org/abs/2611.29762</link>
-      <description>通用不确定性工具包，未在中微子或HEP验证，但方法可迁移至实验分类与异常检测</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;方法雷达&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;不确定性感知机器学习的模块化Python工具包，支持二阶分布、可信集与保形预测，覆盖选择预测、OOD检测与主动学习&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.55；&lt;strong&gt;证据等级：&lt;/strong&gt;transferable&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;通用不确定性工具包，未在中微子或HEP验证，但方法可迁移至实验分类与异常检测&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.29762"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2611.29762+probly%3A+Uncertainty-Aware+Machine+Learning&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2611.29762%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2611.29762%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2611.29762%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9A%E6%96%B9%E6%B3%95%E9%9B%B7%E8%BE%BE%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.55%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Atransferable%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · cs.LG, stat.ML&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">arxiv:2611.29762:hepml-v1</guid>
-      <category>cs.LG</category>
-      <category>stat.ML</category>
-      <category>track:method_radar</category>
-      <category>不确定度量化</category>
-      <category>分类器校准</category>
-      <category>异常检测</category>
-      <category>系统误差处理</category>
-      <pubDate>Sun, 22 Nov 2026 20:51:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
