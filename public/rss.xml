@@ -8,7 +8,412 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:06:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:53:44 +0000</lastBuildDate>
+    <item>
+      <title>Improvements for IceCube Event Reconstruction through Geometry Calibration and Photon Timing Distributions</title>
+      <link>https://inspirehep.net/literature/2770197</link>
+      <description>直接针对IceCube探测器几何校准与光子传播建模，属实验方法研究，值得深入阅读</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用大样本缪子径迹作为校准源，通过最大似然方法确定IceCube光学模块位置，并研究冰的双折射对光子散射的影响&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.90；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接针对IceCube探测器几何校准与光子传播建模，属实验方法研究，值得深入阅读&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (BASE)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法总结（摘要分析）：&lt;/strong&gt;该论文针对IceCube光学模块水平位置标定，提出以大量缪子径迹作为校准光源、结合最大似然方法确定DOM位置的新方案。方法应用于18根中心串，发现4根串相对标称位置有约1–2 m的统计显著偏移，并得到LED闪烁器研究佐证；摘要还称有望校准单个DOM位置。论文同时强调冰的双折射对光子散射建模的重要性；摘要未明确区分模拟与真实数据结果，需查全文。&lt;/p&gt;&lt;h4&gt;摘要中报告的结论&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;此前基于钻头数据或原位校准的x-y坐标确定未能改进通用位置估计，也未将估计不确定度降至几米以下。&lt;/li&gt;&lt;li&gt;论文提出使用大样本缪子径迹作为校准光源，并以最大似然方法确定DOM位置。&lt;/li&gt;&lt;li&gt;该方法应用于18根中心串，发现4根串相对标称位置存在约1–2 m的统计显著偏移。&lt;/li&gt;&lt;li&gt;上述结果得到一项使用LED闪烁器的新研究佐证，该研究还在探测器其他部分发现偏差。&lt;/li&gt;&lt;li&gt;摘要有迹象表明单个DOM位置校准是可能的。&lt;/li&gt;&lt;li&gt;摘要指出冰的双折射性质对光子散射建模具有重要性。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;对高能实验物理的潜在帮助&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;迁移设想：将基于缪子径迹的最大似然几何校准用于其他大型中微子望远镜的DOM/光学模块位置标定。&lt;/li&gt;&lt;li&gt;将校准后的探测器几何及协方差作为事例重建中的几何 nuisance 先验，评估对方向与能量重建的影响。&lt;/li&gt;&lt;li&gt;结合缪子样本与LED/激光校准源建立交叉校验流程，用于探测器几何系统误差评估。&lt;/li&gt;&lt;li&gt;在冰或水介质光子传播模拟中扩展双折射与散射建模，并检验其对校准和重建的影响。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;迁移风险&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;方法依赖特定冰光学模型与双折射参数，跨探测器或跨介质迁移需重新验证。&lt;/li&gt;&lt;li&gt;摘要未说明系统误差、nuisance参数、校准不确定度及模拟-数据差异的处理，需查阅全文确认。&lt;/li&gt;&lt;li&gt;缪子样本选择与径迹重建偏差可能影响位置偏移的显著性。&lt;/li&gt;&lt;li&gt;LED闪烁器佐证需检查与缪子校准之间的共同系统误差，摘要未说明其独立性。&lt;/li&gt;&lt;li&gt;单个DOM位置校准仅为摘要中的迹象，尚未证明可推广。&lt;/li&gt;&lt;li&gt;统计显著偏移在纳入系统误差后是否保持需进一步验证。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;最小验证方案：&lt;/strong&gt;最小可行验证：在已知注入位移的模拟IceCube几何上复现最大似然校准，扫描冰模型/双折射参数与缪子选择 nuisance，检查偏差、覆盖率和系统误差；随后对少量串用真实缪子样本与LED闪烁器做盲交叉验证，并留出串评估过拟合及simulation-to-data shift。&lt;/p&gt;&lt;p&gt;&lt;a href="https://inspirehep.net/literature/2770197"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+INSPIRE%3A2770197+Improvements+for+IceCube+Event+Reconstruction+through+Geometry+Calibration+and+P&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BINSPIRE%3A2770197%5D%28https%3A%2F%2Finspirehep.net%2Fliterature%2F2770197%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Ainspire%3A2770197%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.90%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · inspire:Astrophysics, inspire:Instrumentation&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">inspire:2770197:hepml-v1</guid>
+      <category>inspire:Astrophysics</category>
+      <category>inspire:Instrumentation</category>
+      <category>track:hep_application</category>
+      <category>事件重建</category>
+      <category>光学性质建模</category>
+      <category>探测器几何校准</category>
+      <category>系统误差处理</category>
+      <pubDate>Wed, 20 Mar 2024 09:34:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>FreeFlow: Reference-Free Flow Matching for Proton-Proton Hadronic Event Generation, Joint Conformal Uncertainty, and Bayesian Cross-Section Inference</title>
+      <link>https://arxiv.org/abs/2612.26690</link>
+      <description>高能实验流匹配生成、共形不确定度和截面推断，任务匹配且可迁移</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;方法雷达&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;免参考条件流匹配生成pp强子事件，含共形不确定度量化与贝叶斯截面推断&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.82；&lt;strong&gt;证据等级：&lt;/strong&gt;transferable&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;高能实验流匹配生成、共形不确定度和截面推断，任务匹配且可迁移&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.26690"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2612.26690+FreeFlow%3A+Reference-Free+Flow+Matching+for+Proton-Proton+Hadronic+Event+Generati&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2612.26690%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2612.26690%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2612.26690%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9A%E6%96%B9%E6%B3%95%E9%9B%B7%E8%BE%BE%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.82%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Atransferable%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ph, nucl-th, physics.data-an&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2612.26690:hepml-v1</guid>
+      <category>hep-ph</category>
+      <category>nucl-th</category>
+      <category>physics.data-an</category>
+      <category>track:method_radar</category>
+      <category>不确定度量化</category>
+      <category>事件生成</category>
+      <category>快速模拟</category>
+      <category>截面推断</category>
+      <pubDate>Tue, 15 Dec 2026 13:06:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Slicing the Gaussian Mixture Wasserstein Distance</title>
+      <link>https://arxiv.org/abs/2504.08544</link>
+      <description>切片Wasserstein距离可迁移至高能物理生成模型与域适应评估，但未在中微子或HEP数据上验证。</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;方法雷达&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;提出高斯混合模型混合Wasserstein距离的切片近似方法，降低计算复杂度并保持最优传输性质，用于聚类、图像比较和生成模型。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.55；&lt;strong&gt;证据等级：&lt;/strong&gt;transferable&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;切片Wasserstein距离可迁移至高能物理生成模型与域适应评估，但未在中微子或HEP数据上验证。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2504.08544"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2504.08544+Slicing+the+Gaussian+Mixture+Wasserstein+Distance&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2504.08544%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2504.08544%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2504.08544%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9A%E6%96%B9%E6%B3%95%E9%9B%B7%E8%BE%BE%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.55%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Atransferable%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · cs.LG, cs.NA, math.NA, stat.ML&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2504.08544:hepml-v1</guid>
+      <category>cs.LG</category>
+      <category>cs.NA</category>
+      <category>math.NA</category>
+      <category>stat.ML</category>
+      <category>track:method_radar</category>
+      <category>不确定度量化</category>
+      <category>域适应</category>
+      <category>数据集比较</category>
+      <category>生成模型评估</category>
+      <pubDate>Fri, 11 Apr 2025 13:57:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Safe but Not Certified: The Calibration Cost of a Risk-Controlled Stopping Policy</title>
+      <link>https://arxiv.org/abs/2612.26192</link>
+      <description>统计检验认证风险约束策略的方法可迁移至高能实验的安全停止与序贯监测，但无中微子或HEP直接验证</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;方法雷达&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;风险控制停止策略的统计认证检验与信息量/认证时间分析&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.55；&lt;strong&gt;证据等级：&lt;/strong&gt;transferable&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;统计检验认证风险约束策略的方法可迁移至高能实验的安全停止与序贯监测，但无中微子或HEP直接验证&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.26192"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2612.26192+Safe+but+Not+Certified%3A+The+Calibration+Cost+of+a+Risk-Controlled+Stopping+Polic&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2612.26192%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2612.26192%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2612.26192%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9A%E6%96%B9%E6%B3%95%E9%9B%B7%E8%BE%BE%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.55%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Atransferable%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · cs.LG, stat.AP&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2612.26192:hepml-v1</guid>
+      <category>cs.LG</category>
+      <category>stat.AP</category>
+      <category>track:method_radar</category>
+      <category>安全停止策略的统计认证</category>
+      <category>序贯检验与功效分析</category>
+      <category>系统误差与风险约束验证</category>
+      <pubDate>Wed, 16 Dec 2026 09:11:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ditau Mass Reconstruction for TeV-Scale Resonances at the HL-LHC: Kinematic, Likelihood-Based and Machine-Learning Methods</title>
+      <link>https://arxiv.org/abs/2612.25532</link>
+      <description>虽为高能对撞机双τ重建，非中微子实验，但含丢失中微子重建与DNN方法，对实验质量重建有迁移价值。</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;比较四种双τ质量重建方法：reco质量、共线近似、缺失质量计算器（MMC）与优化深度神经网络（DNN），并评估其在HL-LHC TeV尺度共振搜索中的排除与发现灵敏度。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.60；&lt;strong&gt;证据等级：&lt;/strong&gt;transferable&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;虽为高能对撞机双τ重建，非中微子实验，但含丢失中微子重建与DNN方法，对实验质量重建有迁移价值。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.25532"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2612.25532+Ditau+Mass+Reconstruction+for+TeV-Scale+Resonances+at+the+HL-LHC%3A+Kinematic%2C+Lik&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2612.25532%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2612.25532%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2612.25532%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.60%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Atransferable%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex, hep-ph, physics.data-an&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2612.25532:hepml-v1</guid>
+      <category>hep-ex</category>
+      <category>hep-ph</category>
+      <category>physics.data-an</category>
+      <category>track:hep_application</category>
+      <category>信号与背景区分</category>
+      <category>共振搜索</category>
+      <category>灵敏度评估</category>
+      <category>质量重建</category>
+      <pubDate>Tue, 15 Dec 2026 21:45:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Per-event quantum state tomography at particle colliders</title>
+      <link>https://arxiv.org/abs/2612.27204</link>
+      <description>逐事件自旋密度矩阵提取方法，在Zjj和ttbar模拟上验证，对高能实验重建有迁移价值但非中微子实验</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;基于神经网络的逐事件自旋密度矩阵推断，利用母粒子静止系空间旋转对称性，直接从样本拟合而无需分箱或校准曲线&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.55；&lt;strong&gt;证据等级：&lt;/strong&gt;transferable&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;逐事件自旋密度矩阵提取方法，在Zjj和ttbar模拟上验证，对高能实验重建有迁移价值但非中微子实验&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.27204"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2612.27204+Per-event+quantum+state+tomography+at+particle+colliders&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2612.27204%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2612.27204%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2612.27204%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.55%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Atransferable%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex, hep-ph, quant-ph&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2612.27204:hepml-v1</guid>
+      <category>hep-ex</category>
+      <category>hep-ph</category>
+      <category>quant-ph</category>
+      <category>track:hep_application</category>
+      <category>联合拟合与对称性利用</category>
+      <category>自旋密度矩阵重建</category>
+      <category>逐事件量子态层析</category>
+      <pubDate>Wed, 16 Dec 2026 18:55:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Calibration of the discriminator threshold of the Amplifier-Shaper-Discriminator Chip for the Upgrade of the ATLAS Muon Drift-Tube Chambers for the High-Luminosity LHC</title>
+      <link>https://arxiv.org/abs/2608.24553</link>
+      <description>直接报告ATLAS缪子漂移管ASD芯片阈值标定与空间分辨率提升，属探测器校准实验研究。</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;在单能高能缪子束流中利用sMDT漂移管数据，以初级电子信号标定ASD芯片甄别器阈值，并比较新旧芯片噪声、阈值与空间分辨率。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.72；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接报告ATLAS缪子漂移管ASD芯片阈值标定与空间分辨率提升，属探测器校准实验研究。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2608.24553"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2608.24553+Calibration+of+the+discriminator+threshold+of+the+Amplifier-Shaper-Discriminator&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2608.24553%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2608.24553%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2608.24553%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.72%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex, physics.ins-det&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2608.24553:hepml-v1</guid>
+      <category>hep-ex</category>
+      <category>physics.ins-det</category>
+      <category>track:hep_application</category>
+      <category>探测器校准</category>
+      <category>空间分辨率评估</category>
+      <category>读出电子学标定</category>
+      <pubDate>Tue, 25 Aug 2026 13:37:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Searching for eV-scale sterile neutrinos with eight years of atmospheric neutrinos at the IceCube Neutrino Telescope</title>
+      <link>https://arxiv.org/abs/2005.12943</link>
+      <description>直接报告IceCube大气中微子惰性中微子搜索结果，属实验中微子测量</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用冰立方八年大气中微子事件能量与天顶角重建数据，进行eV尺度惰性中微子3+1模型的拟合与置信区间搜索&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;1.00；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接报告IceCube大气中微子惰性中微子搜索结果，属实验中微子测量&lt;/p&gt;&lt;p&gt;&lt;strong&gt;出版信息（来源记录）：&lt;/strong&gt;Phys.Rev.D 102 (2020) 052009&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (APS)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2005.12943"&gt;论文页面&lt;/a&gt; · &lt;a href="https://doi.org/10.1103/physrevd.102.052009"&gt;DOI&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/1798037"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2005.12943+Searching+for+eV-scale+sterile+neutrinos+with+eight+years+of+atmospheric+neutrin&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2005.12943%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2005.12943%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2005.12943%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A1.00%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex, hep-ph, inspire:Experiment-HEP&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2005.12943:hepml-v1</guid>
+      <category>hep-ex</category>
+      <category>hep-ph</category>
+      <category>inspire:Experiment-HEP</category>
+      <category>track:hep_application</category>
+      <category>中微子振荡分析</category>
+      <category>事件选择与重建</category>
+      <category>系统误差处理</category>
+      <category>联合拟合</category>
+      <pubDate>Thu, 28 May 2020 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Follow-up of Astrophysical Transients in Real Time with the IceCube Neutrino Observatory</title>
+      <link>https://arxiv.org/abs/2012.04577</link>
+      <description>直接报告IceCube实时瞬变后续分析管道及58次分析结果，属实验测量与探测方法。</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;实时低延迟数据分析管道，用于多信使天文瞬变事件的后续中微子搜索&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.90；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接报告IceCube实时瞬变后续分析管道及58次分析结果，属实验测量与探测方法。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;出版信息（来源记录）：&lt;/strong&gt;Astrophys.J. 910 (2021) 4&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (IOP)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2012.04577"&gt;论文页面&lt;/a&gt; · &lt;a href="https://doi.org/10.3847/1538-4357/abe123"&gt;DOI&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/1835460"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2012.04577+Follow-up+of+Astrophysical+Transients+in+Real+Time+with+the+IceCube+Neutrino+Obs&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2012.04577%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2012.04577%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2012.04577%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.90%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · astro-ph.HE, astro-ph.IM, inspire:Astrophysics, inspire:Instrumentation&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2012.04577:hepml-v1</guid>
+      <category>astro-ph.HE</category>
+      <category>astro-ph.IM</category>
+      <category>inspire:Astrophysics</category>
+      <category>inspire:Instrumentation</category>
+      <category>track:hep_application</category>
+      <category>低延迟数据分析</category>
+      <category>多信使触发与后续分析</category>
+      <category>瞬变源中微子搜索</category>
+      <pubDate>Thu, 10 Dec 2020 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Multimessenger Gamma-Ray and Neutrino Coincidence Alerts Using HAWC and IceCube Subthreshold Data</title>
+      <link>https://arxiv.org/abs/2008.10616</link>
+      <description>直接结合IceCube中微子数据与HAWC伽马数据进行联合搜索，属实验中微子与分析技术相关。</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;方法雷达&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;HAWC与IceCube次阈值数据的多信使符合搜索实时告警分析，联合无中微子与伽马射线符合信号，并基于档案数据给出假报警率与结果&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.90；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接结合IceCube中微子数据与HAWC伽马数据进行联合搜索，属实验中微子与分析技术相关。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;出版信息（来源记录）：&lt;/strong&gt;Astrophys.J. 906 (2021) 63&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (IOP)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法总结（摘要分析）：&lt;/strong&gt;HAWC与IceCube通过AMON框架联合搜索河外天体物理源，实时组合次阈值数据寻找光强子或强子相互作用产生的伽马射线与中微子符合信号。利用2015年6月至2018年8月共3.0年活时间的档案数据，发现两个符合事件，假报警率小于1次符合每年，与背景预期一致。实时分析于2019年11月20日启动，并以小于4次符合每年的FAR阈值通过GCN发布警报。&lt;/p&gt;&lt;h4&gt;摘要中报告的结论&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;HAWC和IceCube通过AMON框架实现了对河外天体物理源的多信使联合搜索，实时接收并组合次阈值数据。&lt;/li&gt;&lt;li&gt;基于2015年6月至2018年8月总活时间3.0年的档案数据，发现两个符合事件，其假报警率小于1次符合每年，与背景预期一致。&lt;/li&gt;&lt;li&gt;实时分析于2019年11月20日开始运行，并以小于4次符合每年的FAR阈值通过GCN向社区发布警报。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;对高能实验物理的潜在帮助&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;可将AMON式次阈值数据实时联合搜索与FAR控制框架迁移至其他中微子与伽马射线探测器的多信使符合分析。&lt;/li&gt;&lt;li&gt;可迁移其时间与空间符合统计方法，用于评估低显著性事件的联合显著性及背景期望。&lt;/li&gt;&lt;li&gt;实时警报与FAR阈值管理策略可为其他多信使实时触发系统提供参考。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;迁移风险&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;摘要未说明次阈值数据的筛选标准与背景估计细节，迁移时需核查其是否引入选择偏差。&lt;/li&gt;&lt;li&gt;摘要未说明系统误差、校准或nuisance参数的处理方式，需查阅全文确认。&lt;/li&gt;&lt;li&gt;摘要未说明模拟数据与真实数据之间的一致性检验，simulation-to-data shift风险需评估。&lt;/li&gt;&lt;li&gt;实时报警延迟与FAR阈值之间的权衡未量化，迁移到低延迟场景需验证。&lt;/li&gt;&lt;li&gt;摘要未说明探测器几何与时间关联建模的具体处理，跨实验迁移时需重新校验。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;最小验证方案：&lt;/strong&gt;最小可行验证：使用论文公开的档案数据或按其算法复现两个符合事件及小于1次符合每年的FAR估计，与背景期望对比；在独立时间段上检验FAR稳定性；核查时间窗与空间关联定义对结果的影响。&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2008.10616"&gt;论文页面&lt;/a&gt; · &lt;a href="https://doi.org/10.3847/1538-4357/abcaa4"&gt;DOI&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/1813280"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2008.10616+Multimessenger+Gamma-Ray+and+Neutrino+Coincidence+Alerts+Using+HAWC+and+IceCube+&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2008.10616%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2008.10616%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2008.10616%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9A%E6%96%B9%E6%B3%95%E9%9B%B7%E8%BE%BE%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.90%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · astro-ph.HE, inspire:Astrophysics&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2008.10616:hepml-v1</guid>
+      <category>astro-ph.HE</category>
+      <category>inspire:Astrophysics</category>
+      <category>track:method_radar</category>
+      <category>中微子天体物理源搜索</category>
+      <category>假报警率/背景估计</category>
+      <category>多信使联合搜索</category>
+      <category>实时告警触发</category>
+      <pubDate>Wed, 26 Aug 2020 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>LeptonInjector and LeptonWeighter: A neutrino event generator and weighter for neutrino observatories</title>
+      <link>https://arxiv.org/abs/2012.10449</link>
+      <description>直接面向IceCube等中微子实验的模拟与加权工具，属实验设备与模拟方法</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;高能中微子事件发生器与加权器，用于中微子望远镜快速灵活模拟及标准模型相互作用过程&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;1.00；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接面向IceCube等中微子实验的模拟与加权工具，属实验设备与模拟方法&lt;/p&gt;&lt;p&gt;&lt;strong&gt;出版信息（来源记录）：&lt;/strong&gt;Comput.Phys.Commun. 266 (2021) 108018&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (Elsevier)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2012.10449"&gt;论文页面&lt;/a&gt; · &lt;a href="https://doi.org/10.1016/j.cpc.2021.108018"&gt;DOI&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/1837600"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2012.10449+LeptonInjector+and+LeptonWeighter%3A+A+neutrino+event+generator+and+weighter+for+n&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2012.10449%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2012.10449%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2012.10449%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A1.00%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex, hep-ph, inspire:Computing, inspire:Experiment-HEP, inspire:Phenomenology-HEP, physics.comp-ph&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2012.10449:hepml-v1</guid>
+      <category>hep-ex</category>
+      <category>hep-ph</category>
+      <category>inspire:Computing</category>
+      <category>inspire:Experiment-HEP</category>
+      <category>inspire:Phenomenology-HEP</category>
+      <category>physics.comp-ph</category>
+      <category>track:hep_application</category>
+      <category>事件加权</category>
+      <category>快速模拟</category>
+      <category>背景估计</category>
+      <category>通量计算</category>
+      <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Implementation of IceTop data in the IceCube Realtime Alert System</title>
+      <link>https://inspirehep.net/literature/2037379</link>
+      <description>直接涉及中微子探测器IceTop数据用于大气缪子背景抑制与实时警报，属实验研究。</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;方法雷达&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用IceTop表面空气簇射探测器数据降低大气缪子背景，并改进IceCube实时警报系统的数据驱动筛选。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.90；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接涉及中微子探测器IceTop数据用于大气缪子背景抑制与实时警报，属实验研究。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;出版信息（来源记录）：&lt;/strong&gt;J.Phys.Conf.Ser. 2156 (2021) 012217&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (IOP)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://inspirehep.net/literature/2037379"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://doi.org/10.1088/1742-6596/2156/1/012217"&gt;DOI&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+DOI%3A10.1088%2F1742-6596%2F2156%2F1%2F012217+Implementation+of+IceTop+data+in+the+IceCube+Realtime+Alert+System&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BDOI%3A10.1088%2F1742-6596%2F2156%2F1%2F012217%5D%28https%3A%2F%2Finspirehep.net%2Fliterature%2F2037379%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Adoi%3A10.1088%2F1742-6596%2F2156%2F1%2F012217%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9A%E6%96%B9%E6%B3%95%E9%9B%B7%E8%BE%BE%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.90%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · &lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">doi:10.1088/1742-6596/2156/1/012217:hepml-v1</guid>
+      <category>track:method_radar</category>
+      <category>事例重建与方向/能量选择</category>
+      <category>实时警报筛选</category>
+      <category>背景排除</category>
+      <pubDate>Thu, 24 Feb 2022 09:51:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Training Calibrated Conditional Generative Models with a Sample-Only Coverage Loss</title>
+      <link>https://arxiv.org/abs/2611.15829</link>
+      <description>仅样本覆盖校准损失可用于后验采样与不确定度量化，与无似然推断相关但未在HEP验证</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;方法雷达&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;提出仅依赖样本的可微覆盖概率损失，用于校准条件生成模型的科学反问题后验采样，改善不确定度量化&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.62；&lt;strong&gt;证据等级：&lt;/strong&gt;transferable&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;仅样本覆盖校准损失可用于后验采样与不确定度量化，与无似然推断相关但未在HEP验证&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.15829"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2611.15829+Training+Calibrated+Conditional+Generative+Models+with+a+Sample-Only+Coverage+Lo&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2611.15829%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2611.15829%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9A2611.15829%3Av2%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9A%E6%96%B9%E6%B3%95%E9%9B%B7%E8%BE%BE%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.62%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Atransferable%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · cs.LG, stat.ME, stat.ML&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2611.15829:hepml-v1</guid>
+      <category>cs.LG</category>
+      <category>stat.ME</category>
+      <category>stat.ML</category>
+      <category>track:method_radar</category>
+      <category>不确定度量化/校准</category>
+      <category>后验采样</category>
+      <category>基于仿真的推断</category>
+      <pubDate>Wed, 11 Nov 2026 18:44:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Training for Track &amp; Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions</title>
+      <link>https://arxiv.org/abs/2612.25133</link>
+      <description>高能实验中ML径迹重建基准，直接针对HL-LHC高堆积与探测器重建任务，可迁移至中微子实验径迹分析</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;在高亮度LHC堆积条件下，用统一匹配标准比较GNN、Transformer/MaskFormer等ML径迹寻找器与组合Kalman滤波器的重建性能&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.85；&lt;strong&gt;证据等级：&lt;/strong&gt;transferable&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;高能实验中ML径迹重建基准，直接针对HL-LHC高堆积与探测器重建任务，可迁移至中微子实验径迹分析&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.25133"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2612.25133+Training+for+Track+%26+Field%3A+A+Benchmark+of+Machine-Learning-Based+Track+Finders+&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2612.25133%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2612.25133%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2612.25133%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.85%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Atransferable%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · cs.LG, hep-ex, physics.ins-det&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2612.25133:hepml-v1</guid>
+      <category>cs.LG</category>
+      <category>hep-ex</category>
+      <category>physics.ins-det</category>
+      <category>track:hep_application</category>
+      <category>径迹重建</category>
+      <category>粒子鉴别</category>
+      <category>高堆积环境下的探测器性能评估</category>
+      <pubDate>Tue, 15 Dec 2026 18:56:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Charged Higgs boson search at future neutrino telescope and Higgs factory</title>
+      <link>https://arxiv.org/abs/2607.20963</link>
+      <description>直接给出中微子望远镜带电希格斯搜寻的预期灵敏度，涉及事例选择与重建策略，属实验相关研究</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;在简化基准场景中评估未来中微子望远镜与轻子对撞机对带电希格斯玻色子的发现潜力，比较不同天体物理中微子通量模型、探测器体积、muon-track与cascade事例选择及重建策略&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.88；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接给出中微子望远镜带电希格斯搜寻的预期灵敏度，涉及事例选择与重建策略，属实验相关研究&lt;/p&gt;&lt;p&gt;&lt;strong&gt;出版信息（来源记录）：&lt;/strong&gt;Phys.Rev.D 114 (2026) 115031&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (APS)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2607.20963"&gt;论文页面&lt;/a&gt; · &lt;a href="https://doi.org/10.1103/9f49-zn38"&gt;DOI&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/3182759"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2607.20963+Charged+Higgs+boson+search+at+future+neutrino+telescope+and+Higgs+factory&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2607.20963%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2607.20963%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9A2607.20963%3Av2%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.88%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · astro-ph.HE, hep-ex, hep-ph, inspire:Astrophysics, inspire:Experiment-HEP, inspire:Phenomenology-HEP&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2607.20963:hepml-v1</guid>
+      <category>astro-ph.HE</category>
+      <category>hep-ex</category>
+      <category>hep-ph</category>
+      <category>inspire:Astrophysics</category>
+      <category>inspire:Experiment-HEP</category>
+      <category>inspire:Phenomenology-HEP</category>
+      <category>track:hep_application</category>
+      <category>事件重建</category>
+      <category>信号与背景事例选择</category>
+      <category>探测器体积灵敏度评估</category>
+      <category>新物理搜寻</category>
+      <pubDate>Thu, 23 Jul 2026 06:41:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Simulation of Single-Pion Production Reactions Using the ANL-Osaka DCC Model in the NEUT Neutrino Event Generator</title>
+      <link>https://arxiv.org/abs/2612.10281</link>
+      <description>直接改进NEUT中微子单π产生模拟，属实验模拟与系统误差关键环节。</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;在NEUT中微子事件生成器中更新单π产生模型，改进不变质量截断、Adler参考系运动学和核束缚能。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;1.00；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接改进NEUT中微子单π产生模拟，属实验模拟与系统误差关键环节。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.10281"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2612.10281+Simulation+of+Single-Pion+Production+Reactions+Using+the+ANL-Osaka+DCC+Model+in+&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2612.10281%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2612.10281%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9A2612.10281%3Av2%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A1.00%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex, hep-ph, hep-th&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2612.10281:hepml-v1</guid>
+      <category>hep-ex</category>
+      <category>hep-ph</category>
+      <category>hep-th</category>
+      <category>track:hep_application</category>
+      <category>中微子事件生成器</category>
+      <category>单π产生模拟</category>
+      <category>核靶相互作用建模</category>
+      <pubDate>Mon, 07 Dec 2026 03:54:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Distillation of a Normalising Flow into a Compact Symbolic Expression for Real-Time Anomaly Detection at the LHC Level-1 Trigger</title>
+      <link>https://arxiv.org/abs/2611.30896</link>
+      <description>方法针对LHC Level-1触发实时异常检测，已在基准新物理场景与FPGA验证，具明确高能实验可迁移性</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;用符号回归与知识蒸馏将正规化流异常检测模型压缩为显式公式，用于LHC一级触发实时异常检测&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.82；&lt;strong&gt;证据等级：&lt;/strong&gt;transferable&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;方法针对LHC Level-1触发实时异常检测，已在基准新物理场景与FPGA验证，具明确高能实验可迁移性&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.30896"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2611.30896+Distillation+of+a+Normalising+Flow+into+a+Compact+Symbolic+Expression+for+Real-T&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2611.30896%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2611.30896%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9A2611.30896%3Av2%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.82%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Atransferable%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2611.30896:hepml-v1</guid>
+      <category>FPGA低延迟部署</category>
+      <category>hep-ex</category>
+      <category>track:hep_application</category>
+      <category>异常检测</category>
+      <category>模型压缩与知识蒸馏</category>
+      <category>特征选择</category>
+      <category>触发系统实时推断</category>
+      <pubDate>Mon, 23 Nov 2026 15:59:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>End-to-end fast simulation of the ALICE Zero Degree Calorimeter using generative models</title>
+      <link>https://arxiv.org/abs/2612.21803</link>
+      <description>直接针对ALICE ZDC探测器响应，用生成模型做快速模拟并在全模拟上验证，属可迁移方法且有明确HEP任务用途</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;用条件生成模型（扩散模型与流匹配）替代Geant4簇射传播，实现ALICE零度量能器端到端快速模拟&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.90；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接针对ALICE ZDC探测器响应，用生成模型做快速模拟并在全模拟上验证，属可迁移方法且有明确HEP任务用途&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法总结（摘要分析）：&lt;/strong&gt;论文针对ALICE零度量能器（ZDC）前向旁观核子强子簇射Geant4模拟耗时问题，提出模块化快速模拟：用条件扩散概率模型和条件流匹配模型替代簇射传播，直接生成中子、质子量能器数字化前响应。模型在单旁观核子上训练并与全模拟验证；二者均能再现Geant4主要响应特征，流匹配最快，扩散在部分观测量上略优；响应生成时间降低数个量级，为大规模ALICE模拟提供路径。摘要未报告真实碰撞数据验证。&lt;/p&gt;&lt;h4&gt;摘要中报告的结论&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;用条件扩散概率模型和条件流匹配模型替代Geant4簇射传播，直接生成ZDC中子/质子量能器数字化前响应。&lt;/li&gt;&lt;li&gt;模型在单旁观核子上训练，并针对全模拟（Geant4）进行验证。&lt;/li&gt;&lt;li&gt;两种生成方法均能再现Geant4响应的主要特征，并在精度与推理速度间存在互补权衡。&lt;/li&gt;&lt;li&gt;条件流匹配模型生成最快，扩散模型在部分选定观测量上一致性略好。&lt;/li&gt;&lt;li&gt;所提方法将ZDC响应生成时间降低数个量级，可用于大规模ALICE模拟活动。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;对高能实验物理的潜在帮助&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;迁移设想：将条件生成模型用于其他量能器或前向探测器数字化前响应的快速模拟，作为Geant4簇射传播的加速模块。&lt;/li&gt;&lt;li&gt;迁移设想：在ZDC物理分析中探索生成响应与重建、校准和协方差评估的联合验证流程。&lt;/li&gt;&lt;li&gt;迁移设想：研究事件级条件生成或多粒子叠加条件下的快速响应生成，以服务大规模MC生产。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;迁移风险&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;摘要仅报告单旁观核子训练和全模拟验证，事件级多粒子叠加、簇射间关联与稀有尾部外推需核查。&lt;/li&gt;&lt;li&gt;仿真到真实数据（simulation-to-data）的偏移、探测器几何/材料变化及校准差异摘要未说明，需查阅全文确认。&lt;/li&gt;&lt;li&gt;系统误差、nuisance参数、事件权重及负权处理摘要未说明，需查阅全文确认。&lt;/li&gt;&lt;li&gt;生成模型的推理延迟与精度权衡在摘要中仅作定性描述，部署到大规模生产前需量化资源开销。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;最小验证方案：&lt;/strong&gt;最小方案：在独立Geant4单旁观核子测试集上比较生成与全模拟的数字化前响应分布、能量响应、簇射形状、相关性及尾部；再做多粒子叠加/事件级验证并扫描探测器几何与校准扰动；记录推理时间与内存；若可得真实碰撞数据，按标准校准比较数据/MC并量化协方差与nuisance敏感性。&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.21803"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2612.21803+End-to-end+fast+simulation+of+the+ALICE+Zero+Degree+Calorimeter+using+generative&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2612.21803%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2612.21803%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2612.21803%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.90%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2612.21803:hepml-v1</guid>
+      <category>hep-ex</category>
+      <category>track:hep_application</category>
+      <category>快速模拟</category>
+      <category>探测器响应生成</category>
+      <category>蒙特卡洛生产加速</category>
+      <pubDate>Mon, 14 Dec 2026 09:08:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nanosecond unsupervised anomaly detection for real-time data selection in the CMS experiment at the CERN LHC</title>
+      <link>https://arxiv.org/abs/2612.22273</link>
+      <description>CMS 实时触发中无监督异常检测的首次硬件部署，含数据验证与延迟指标</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;FPGA 上亚100 ns 推理的无监督异常检测用于 CMS 实时数据筛选&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.72；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;CMS 实时触发中无监督异常检测的首次硬件部署，含数据验证与延迟指标&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.22273"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2612.22273+Nanosecond+unsupervised+anomaly+detection+for+real-time+data+selection+in+the+CM&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2612.22273%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2612.22273%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2612.22273%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.72%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex, physics.ins-det&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2612.22273:hepml-v1</guid>
+      <category>FPGA 固件实现</category>
+      <category>hep-ex</category>
+      <category>physics.ins-det</category>
+      <category>track:hep_application</category>
+      <category>在线机器学习推理</category>
+      <category>实时触发与数据筛选</category>
+      <category>异常检测</category>
+      <pubDate>Mon, 14 Dec 2026 13:45:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>A new approach to photomultiplier tube calibration using Fourier analysis</title>
+      <link>https://arxiv.org/abs/2612.08672</link>
+      <description>提出无需特定电荷放大模型的PMT增益标定新方法，并在实验数据上验证，直接服务于中微子探测器校准</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;基于傅里叶变换的单光电子电荷分布增益标定方法，结合蒙特卡洛与R1408实测数据验证&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.90；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;提出无需特定电荷放大模型的PMT增益标定新方法，并在实验数据上验证，直接服务于中微子探测器校准&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法总结（摘要分析）：&lt;/strong&gt;论文提出一种基于傅里叶变换的PMT增益标定新方法，不依赖特定电荷放大模型。作者给出单光电子电荷分布傅里叶变换幅值的渐近公式，利用基座重标定从|S̃_R(k)|得到光源均值μ，并强调SPE响应标准差需大于基座标准差。蒙特卡洛数据验证增益计算无显著偏差，并用Hamamatsu R1408 PMT的大量实测数据得到与既往研究一致的结果，方法比传统拟合更快。&lt;/p&gt;&lt;h4&gt;摘要中报告的结论&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;提出一种不依赖特定电荷放大模型的PMT增益标定方法。&lt;/li&gt;&lt;li&gt;给出单光电子电荷分布傅里叶变换幅值的渐近公式，并说明可由|S̃_R(k)|经基座重标定得到光源均值μ。&lt;/li&gt;&lt;li&gt;方法要求单光电子响应标准差大于基座标准差。&lt;/li&gt;&lt;li&gt;蒙特卡洛数据表明增益计算无显著偏差。&lt;/li&gt;&lt;li&gt;对Hamamatsu R1408 PMT实测数据的分析结果与既往研究一致。&lt;/li&gt;&lt;li&gt;该方法比传统拟合方法更快。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;对高能实验物理的潜在帮助&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;可迁移设想：将傅里叶变换标定用于大型中微子探测器（如液体闪烁体或水切伦科夫探测器）的PMT增益在线监测与批量标定。&lt;/li&gt;&lt;li&gt;可迁移设想：结合近端/远端探测器标定流程，用该方法快速提取PMT单光电子响应参数，降低标定时间成本。&lt;/li&gt;&lt;li&gt;可迁移设想：在多PMT阵列中探索基座重标定与协方差建模，用于增益漂移监测。&lt;/li&gt;&lt;li&gt;可迁移设想：将方法扩展至不同PMT型号和不同光源强度条件下的标定，但需重新验证。&lt;/li&gt;&lt;li&gt;可迁移设想：与机器学习结合做自动化异常PMT识别或参数回归，但这属于后续探索，非论文已验证内容。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;迁移风险&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;摘要仅报告Hamamatsu R1408 PMT与蒙特卡洛验证，迁移到其他PMT型号或探测器几何时需重新验证。&lt;/li&gt;&lt;li&gt;方法依赖SPE响应标准差大于基座标准差，若实际噪声、暗计数或电子学基线展宽较大，适用性需核查。&lt;/li&gt;&lt;li&gt;摘要未说明系统误差、 nuisance 参数、负权事件、校准、探测器几何、近远端关联和协方差处理，需查阅全文确认。&lt;/li&gt;&lt;li&gt;摘要未说明真实数据与模拟之间是否存在simulation-to-data shift，迁移到中微子实验需评估。&lt;/li&gt;&lt;li&gt;傅里叶变换标定对采样率、触发阈值和电荷积分窗口敏感，摘要未说明这些实验条件，需核查。&lt;/li&gt;&lt;li&gt;推理延迟和在线部署可行性摘要未说明，需另行评估。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;最小验证方案：&lt;/strong&gt;最小可行验证：选取目标中微子探测器的少量PMT，采集已知光源强度的基座与单光电子电荷谱；按论文公式计算|S̃_R(k)|并重标定基座得到μ和增益；与传统拟合结果对比，检查偏差与重复性；再在模拟数据中注入不同噪声、基线展宽和SPE形状变化，评估适用边界；最后评估在线处理延迟与协方差影响。&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.08672"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2612.08672+A+new+approach+to+photomultiplier+tube+calibration+using+Fourier+analysis&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2612.08672%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2612.08672%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2612.08672%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.90%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2612.08672:hepml-v1</guid>
+      <category>PMT增益标定</category>
+      <category>hep-ex</category>
+      <category>track:hep_application</category>
+      <category>信号处理</category>
+      <category>探测器校准</category>
+      <pubDate>Sat, 05 Dec 2026 08:06:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>GOOP: A Differentiable Optical Simulation for Liquid Argon Time Projection Chambers</title>
+      <link>https://arxiv.org/abs/2612.09145</link>
+      <description>直接针对LArTPC闪烁光模拟瓶颈，可用于时标与位置重建，属实验模拟与重建方法。</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;可微闪烁光模拟与神经代理，从能量沉积到探测器波形&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.90；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接针对LArTPC闪烁光模拟瓶颈，可用于时标与位置重建，属实验模拟与重建方法。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法总结（摘要分析）：&lt;/strong&gt;本文提出GOOP，一种面向液氩时间投影室（LArTPC）闪烁光的可微模拟器，可从Geant4能量沉积一直输出到探测器波形。为压缩基于Chroma的查找表（LUT），作者比较了PCA库与采用正弦激活的神经代理SIREN-TV。两者在1 ns读出分辨率内均复现可见度、首达时间和上升沿。SIREN-TV仅需0.57 GB显存，较PCA少45倍，采样时间约3 ms，比全光子追踪快三个数量级以上；其输出本身光滑，对高统计参考的逼近优于训练所用LUT。借助全链路梯度，对发射超过10^7光子的偏移径迹可将位置恢复到约9 mm。&lt;/p&gt;&lt;h4&gt;摘要中报告的结论&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;GOOP实现了从Geant4能量沉积到探测器级波形的可微闪烁光模拟流程。&lt;/li&gt;&lt;li&gt;传统预计算LUT不可微，且探测器每次改动都需重新生成；PCA库与SIREN-TV是对Chroma生成LUT的两种压缩。&lt;/li&gt;&lt;li&gt;PCA库与SIREN-TV均在1 ns读出分辨率内复现了LUT的可见度、首达时间和定时响应上升沿。&lt;/li&gt;&lt;li&gt;SIREN-TV占0.57 GB GPU显存，比PCA库少45倍，采样时间约3 ms，比全光子追踪快三个数量级以上。&lt;/li&gt;&lt;li&gt;由于结构上有光滑性，SIREN-TV对高统计参考的逼近优于其训练所用的LUT。&lt;/li&gt;&lt;li&gt;利用贯穿全流程的梯度，对发射光子数超过10^7的偏移粒子径迹，位置恢复到约9 mm（为模拟/方法演示结果，摘要未报告真实探测器数据结果）。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;对高能实验物理的潜在帮助&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;迁移设想：把SIREN-TV一类神经代理作为LArTPC光学模拟的快速替代，用于DUNE/ProtoDUNE等的大规模MC产生与光时间拟合。&lt;/li&gt;&lt;li&gt;迁移设想：利用可微全链路梯度，将闪烁光定时残差纳入端到端重建，与电荷读出给出的三维径迹做一致性约束。&lt;/li&gt;&lt;li&gt;迁移设想：用梯度对光学模型参数（如散射/反射）做可微校准；该用途摘要未验证，需要用真实数据检验。&lt;/li&gt;&lt;li&gt;迁移设想：在超新星中微子等低能光信号分析中加速光学响应评估。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;迁移风险&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;真实探测器的光学模型（Rayleigh散射、波长转换、反射、几何与光学边界、淬灭/复合）与Chroma LUT的差异摘要未说明，需查阅全文确认。&lt;/li&gt;&lt;li&gt;闪烁产额随dE与能量的依赖、低能区表现、多径迹叠加与堆积效应摘要未说明。&lt;/li&gt;&lt;li&gt;SIREN-TV由LUT训练，其精度上限受训练LUT统计量与系统性影响；摘要虽称其逼近高统计参考更好，但缺少真实数据验证。&lt;/li&gt;&lt;li&gt;梯度反演可能依赖初始化并陷入局部极小；位置恢复仅报告了&amp;gt;10^7光子径迹，低光统计径迹的表现未知。&lt;/li&gt;&lt;li&gt;推理延迟与显存：单次约3 ms、0.57 GB，但大规模事件与多探测器的总成本、batch与并行性摘要未说明。&lt;/li&gt;&lt;li&gt;Geant4能量沉积的权重处理、系统误差和nuisance参数处理摘要未说明，需查阅全文确认。&lt;/li&gt;&lt;li&gt;跨探测器几何与近远端差异下的泛化能力摘要未说明。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;最小验证方案：&lt;/strong&gt;最小可行验证：先用公开LArTPC光学数据（如MicroBooNE/ProtoDUNE已发表光与电荷重建结果）核对该类可微模拟预测的光子时间分布与首达时间残差；再在加入探测器光学效应与噪声的模拟混合集上检验梯度拟合得到的位置偏差与覆盖度，并与电荷径迹对照；对训练LUT的统计量、探测器几何做消融，检查SIREN-TV相对LUT的改进是否复现；最后量化端到端重建中的系统误差来源和推理开销。&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.09145"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2612.09145+GOOP%3A+A+Differentiable+Optical+Simulation+for+Liquid+Argon+Time+Projection+Chamb&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2612.09145%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2612.09145%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2612.09145%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.90%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2612.09145:hepml-v1</guid>
+      <category>hep-ex</category>
+      <category>track:hep_application</category>
+      <category>位置重建</category>
+      <category>快速模拟</category>
+      <category>探测器响应</category>
+      <category>校准</category>
+      <pubDate>Sat, 05 Dec 2026 19:56:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Machine-learning-based energy reconstruction for hadronic showers</title>
+      <link>https://arxiv.org/abs/2612.08142</link>
+      <description>直接报告高粒度量能器强子能量重建的模拟研究，方法可迁移至中微子实验量能器</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;基于命中级点云回归的高粒度量能器强子能量重建，含粒子种类专用与通用回归器及时间分辨率研究&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.88；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接报告高粒度量能器强子能量重建的模拟研究，方法可迁移至中微子实验量能器&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.08142"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2612.08142+Machine-learning-based+energy+reconstruction+for+hadronic+showers&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2612.08142%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2612.08142%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2612.08142%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.88%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex, physics.ins-det&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2612.08142:hepml-v1</guid>
+      <category>hep-ex</category>
+      <category>physics.ins-det</category>
+      <category>track:hep_application</category>
+      <category>探测器性能研究</category>
+      <category>能量重建</category>
+      <category>高粒度量能器校准</category>
+      <pubDate>Tue, 01 Dec 2026 06:03:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Search for New Heavy Gauge Bosons in $\sqrt{s}=13$~TeV $pp$ Collisions with the ATLAS Detector</title>
+      <link>https://inspirehep.net/literature/1778632</link>
+      <description>ATLAS 实测 W'→eν 搜索及频繁学派限值设定，属直接中微子/高能实验分析</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;ATLAS 13 TeV 质子-质子对撞中基于横向质量谱搜索重带电规范玻色子 W&amp;#x27;→eν，采用横向质量 mT 作为搜索变量并结合稀有背景的模拟与数据驱动方法，使用频繁学派统计框架给出排除限并开展 HVT 模型重解释与联合拟合&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.95；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;ATLAS 实测 W&amp;#x27;→eν 搜索及频繁学派限值设定，属直接中微子/高能实验分析&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (CERN)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://inspirehep.net/literature/1778632"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://doi.org/10.17638/03026560"&gt;DOI&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+DOI%3A10.17638%2F03026560+Search+for+New+Heavy+Gauge+Bosons+in+%24%5Csqrt%7Bs%7D%3D13%24~TeV+%24pp%24+Collisions+with+the+&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BDOI%3A10.17638%2F03026560%5D%28https%3A%2F%2Finspirehep.net%2Fliterature%2F1778632%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Adoi%3A10.17638%2F03026560%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.95%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · inspire:Experiment-HEP&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">doi:10.17638/03026560:hepml-v1</guid>
+      <category>inspire:Experiment-HEP</category>
+      <category>track:hep_application</category>
+      <category>共振重建与横向质量分析</category>
+      <category>多通道联合拟合</category>
+      <category>新物理搜索</category>
+      <category>统计排除限设定</category>
+      <category>背景估计与系统误差处理</category>
+      <pubDate>Wed, 05 Feb 2020 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Particle transformers for identifying Lorentz-boosted Higgs bosons decaying to a pair of W bosons</title>
+      <link>https://arxiv.org/abs/2604.09809</link>
+      <description>LHC实验中的喷注标记与数据校准，方法可用于高能实验，与中微子无直接联系</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;粒子Transformer对 boosted Higgs→WW 喷注进行标记，并在 CMS 13 TeV 数据上校准效率&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.72；&lt;strong&gt;证据等级：&lt;/strong&gt;transferable&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;LHC实验中的喷注标记与数据校准，方法可用于高能实验，与中微子无直接联系&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2604.09809"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2604.09809+Particle+transformers+for+identifying+Lorentz-boosted+Higgs+bosons+decaying+to+a&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2604.09809%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2604.09809%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9A2604.09809%3Av2%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.72%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Atransferable%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex, physics.ins-det&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2604.09809:hepml-v1</guid>
+      <category>hep-ex</category>
+      <category>physics.ins-det</category>
+      <category>track:hep_application</category>
+      <category>信号背景分类</category>
+      <category>喷注标记</category>
+      <category>粒子鉴别</category>
+      <category>系统误差与效率校准</category>
+      <pubDate>Fri, 10 Apr 2026 18:33:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Separating Covariate Shift from Mechanism Change with Two Discriminators: CJSD, a Conditional Discrepancy with an Exact Covariate-Concept Decomposition</title>
+      <link>https://arxiv.org/abs/2608.19885</link>
+      <description>统计方法可迁移至实验数据的域偏移与系统误差诊断，但未在中微子或高能实验验证。</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;方法雷达&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;提出条件Jensen-Shannon差异度量，用两个判别器分解协变量偏移与概念/机制变化，并提供置信区间与序贯检验。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.55；&lt;strong&gt;证据等级：&lt;/strong&gt;transferable&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;统计方法可迁移至实验数据的域偏移与系统误差诊断，但未在中微子或高能实验验证。&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2608.19885"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2608.19885+Separating+Covariate+Shift+from+Mechanism+Change+with+Two+Discriminators%3A+CJSD%2C+&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2608.19885%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2608.19885%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9A2608.19885%3Av1%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9A%E6%96%B9%E6%B3%95%E9%9B%B7%E8%BE%BE%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.55%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Atransferable%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · cs.AI, cs.LG&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2608.19885:hepml-v1</guid>
+      <category>cs.AI</category>
+      <category>cs.LG</category>
+      <category>track:method_radar</category>
+      <category>数据集与标注变化监测</category>
+      <category>模拟/合成数据保真度审计</category>
+      <category>系统误差与域偏移诊断</category>
+      <pubDate>Mon, 24 Aug 2026 04:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The calibration of large-radius jets using the Run 2 dataset with the ATLAS detector</title>
+      <link>https://arxiv.org/abs/2607.25893</link>
+      <description>高能实验探测器校准与系统误差处理，属可迁移方法，非中微子直接研究</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;ATLAS Run 2大半径喷注（UFO+Soft Drop）能量与质量刻度校准，含MC修正、原位数据验证及残差系统误差评估&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.72；&lt;strong&gt;证据等级：&lt;/strong&gt;transferable&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;高能实验探测器校准与系统误差处理，属可迁移方法，非中微子直接研究&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2607.25893"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2607.25893+The+calibration+of+large-radius+jets+using+the+Run+2+dataset+with+the+ATLAS+dete&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2607.25893%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2607.25893%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9A2607.25893%3Av1%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.72%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Atransferable%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2607.25893:hepml-v1</guid>
+      <category>hep-ex</category>
+      <category>track:hep_application</category>
+      <category>喷注能量/质量刻度校准</category>
+      <category>提升对象测量与BSM搜索</category>
+      <category>系统误差估计</category>
+      <pubDate>Wed, 29 Jul 2026 04:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Machine-Learning-Based Waveform Discrimination in the Front-End Electronics of the Belle II Central Drift Chamber for Cross-Talk Noise Reduction</title>
+      <link>https://arxiv.org/abs/2607.25174</link>
+      <description>Belle II CDC前端FPGA实时ML波形判别抑制串扰，含校准运行验证，属实验读出与触发方法</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;在Belle II CDC前端电子学FPGA上部署轻量级BDT进行波形判别，抑制串扰噪声与假触发&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.80；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;Belle II CDC前端FPGA实时ML波形判别抑制串扰，含校准运行验证，属实验读出与触发方法&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2607.25174"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2607.25174+Machine-Learning-Based+Waveform+Discrimination+in+the+Front-End+Electronics+of+t&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2607.25174%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2607.25174%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9A2607.25174%3Av1%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.80%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex, physics.ins-det&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2607.25174:hepml-v1</guid>
+      <category>hep-ex</category>
+      <category>physics.ins-det</category>
+      <category>track:hep_application</category>
+      <category>前端触发</category>
+      <category>噪声抑制</category>
+      <category>实时推理</category>
+      <category>波形分类</category>
+      <pubDate>Wed, 29 Jul 2026 04:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Cosmogenic Neutrinos Challenge the Cosmic Ray Proton Dip Model</title>
       <link>https://inspirehep.net/literature/1686623</link>
@@ -1016,6 +1421,24 @@
       <pubDate>Tue, 11 Aug 2026 04:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Measurement of the neutrino-nucleon cross section across four decades in energy with IceCube</title>
+      <link>https://arxiv.org/abs/2612.18558</link>
+      <description>直接报告冰立方中微子-核子截面测量，属实验中微子核心研究</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用冰立方10年数据，通过地球吸收效应测量750 GeV至10 PeV能区的中微子-核子深非弹性散射截面&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;1.00；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接报告冰立方中微子-核子截面测量，属实验中微子核心研究&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.18558"&gt;论文页面&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/3241568"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2612.18558+Measurement+of+the+neutrino-nucleon+cross+section+across+four+decades+in+energy+&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2612.18558%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2612.18558%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9A2612.18558%3Av1%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A1.00%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · astro-ph.HE, hep-ex, hep-ph, inspire:Astrophysics, inspire:Experiment-HEP, inspire:Phenomenology-HEP&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">arxiv:2612.18558:hepml-v1</guid>
+      <category>astro-ph.HE</category>
+      <category>hep-ex</category>
+      <category>hep-ph</category>
+      <category>inspire:Astrophysics</category>
+      <category>inspire:Experiment-HEP</category>
+      <category>inspire:Phenomenology-HEP</category>
+      <category>track:hep_application</category>
+      <category>中微子-核子相互作用截面测量</category>
+      <category>探测器事件选择与联合拟合</category>
+      <category>高能中微子通量分析</category>
+      <pubDate>Fri, 11 Dec 2026 14:16:40 +0000</pubDate>
+    </item>
+    <item>
       <title>Design, Construction, and Initial Performance of the OSIRIS Detector Hardware for JUNO</title>
       <link>https://arxiv.org/abs/2612.21010</link>
       <description>直接报告JUNO中微子实验探测器硬件、本底控制与性能，属于实验研究</description>
@@ -1075,24 +1498,6 @@
       <category>systematic uncertainty treatment</category>
       <category>track:method_radar</category>
       <pubDate>Tue, 01 Sep 2026 04:44:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Measurement of the neutrino-nucleon cross section across four decades in energy with IceCube</title>
-      <link>https://arxiv.org/abs/2612.18558</link>
-      <description>直接报告冰立方中微子-核子截面测量，属实验中微子核心研究</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用冰立方10年数据，通过地球吸收效应测量750 GeV至10 PeV能区的中微子-核子深非弹性散射截面&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;1.00；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接报告冰立方中微子-核子截面测量，属实验中微子核心研究&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.18558"&gt;论文页面&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/3241568"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2612.18558+Measurement+of+the+neutrino-nucleon+cross+section+across+four+decades+in+energy+&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2612.18558%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2612.18558%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9A2612.18558%3Av1%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A1.00%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · astro-ph.HE, hep-ex, hep-ph, inspire:Astrophysics, inspire:Experiment-HEP, inspire:Phenomenology-HEP&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">arxiv:2612.18558:hepml-v1</guid>
-      <category>astro-ph.HE</category>
-      <category>hep-ex</category>
-      <category>hep-ph</category>
-      <category>inspire:Astrophysics</category>
-      <category>inspire:Experiment-HEP</category>
-      <category>inspire:Phenomenology-HEP</category>
-      <category>track:hep_application</category>
-      <category>中微子-核子相互作用截面测量</category>
-      <category>探测器事件选择与联合拟合</category>
-      <category>高能中微子通量分析</category>
-      <pubDate>Fri, 11 Dec 2026 14:16:40 +0000</pubDate>
     </item>
     <item>
       <title>High-energy neutrino emission from the Milky Way</title>
@@ -2340,6 +2745,20 @@
       <pubDate>Mon, 27 Jul 2026 04:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>First Measurement of Electron Neutrino Cross Sections in Kinematic Imbalance Variables using the MicroBooNE Detector</title>
+      <link>https://inspirehep.net/literature/3241216</link>
+      <description>直接报告MicroBooNE电子中微子截面测量，属实验中微子核心研究。</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用MicroBooNE液氩TPC首次测量电子中微子带电流微分截面随运动学失衡变量的变化&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;1.00；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接报告MicroBooNE电子中微子截面测量，属实验中微子核心研究。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (submitter)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法总结（摘要分析）：&lt;/strong&gt;该论文利用MicroBooNE液氩TPC在Booster中微子束1.3×10^21 POT数据，首次测量氩核上带电电流电子中微子散射随运动学失衡变量的通量积分微分截面。选取末态仅含一个可见电子、一个可见质子和无可见π介子的样本，得到139个候选数据事件，选择效率17.3%、纯度63.0%。测量结果与多种中微子事件产生器配置比较，在预期末态相互作用影响较弱的相空间区域发现模型与数据存在差异，为SBN和DUNE改进电子中微子相互作用建模提供基准。&lt;/p&gt;&lt;h4&gt;摘要中报告的结论&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;首次在MicroBooNE上测量带电电流电子中微子与氩核散射随运动学失衡变量变化的通量积分微分截面。&lt;/li&gt;&lt;li&gt;分析使用对应1.3×10^21质子打靶的完整数据集，样本含139个候选数据事件。&lt;/li&gt;&lt;li&gt;事件选择要求末态有一个可见电子、一个可见质子和无可见π介子，选择效率为17.3%，纯度为63.0%。&lt;/li&gt;&lt;li&gt;测量截面与多种中微子事件产生器配置比较，在预期末态相互作用影响较弱的相空间区域发现模型预测与数据存在差异。&lt;/li&gt;&lt;li&gt;该测量为SBN和DUNE改进电子中微子相互作用建模提供新基准。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;对高能实验物理的潜在帮助&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;迁移设想：用机器学习改进电子中微子事件选择与背景抑制，以提升样本纯度或效率，但需在真实数据上验证。&lt;/li&gt;&lt;li&gt;迁移设想：用机器学习辅助微分截面 unfold 和协方差估计，处理探测器响应与背景扣除，但不得预设其能降低系统误差。&lt;/li&gt;&lt;li&gt;迁移设想：利用运动学失衡变量训练模型区分核效应、多核子过程与末态相互作用，用于事件产生器调参。&lt;/li&gt;&lt;li&gt;迁移设想：将此类电子中微子截面测量作为SBN/DUNE近远端振荡分析的相互作用模型约束输入。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;迁移风险&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;摘要未说明系统误差、协方差矩阵、unfold 正则化及 nuisance 参数处理，需查阅全文确认；任何ML迁移都需重新评估这些处理。&lt;/li&gt;&lt;li&gt;摘要未说明通量不确定度、探测器校准、能量响应和模拟到数据的修正细节，需核查。&lt;/li&gt;&lt;li&gt;样本限定为单电子单质子无π末态，ML模型向其他末态、能量或探测器几何迁移存在泛化风险。&lt;/li&gt;&lt;li&gt;模型与数据的差异可能混杂核效应、末态相互作用、通量与探测器响应，ML方法不自动消除这些混杂。&lt;/li&gt;&lt;li&gt;摘要未说明负权事件或事件产生器权重的处理；若用于ML训练或重加权需专门核查。&lt;/li&gt;&lt;li&gt;运动学失衡变量依赖可见粒子重建和束流方向，迁移到不同束流配置或LArTPC几何需检验。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;最小验证方案：&lt;/strong&gt;最小可行方案：在MicroBooNE数据上复现传统选择与截面结果；用模拟伪数据和分run/POT切分验证ML选择或unfold，比较效率、纯度、迁移矩阵与协方差；进行通量、校准、FSI等系统变体；报告权重与负权处理；在独立样本或SBN/DUNE前检验泛化。&lt;/p&gt;&lt;p&gt;&lt;a href="https://inspirehep.net/literature/3241216"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+INSPIRE%3A3241216+First+Measurement+of+Electron+Neutrino+Cross+Sections+in+Kinematic+Imbalance+Var&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BINSPIRE%3A3241216%5D%28https%3A%2F%2Finspirehep.net%2Fliterature%2F3241216%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Ainspire%3A3241216%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A1.00%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · inspire:Experiment-HEP&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">inspire:3241216:hepml-v1</guid>
+      <category>inspire:Experiment-HEP</category>
+      <category>track:hep_application</category>
+      <category>中微子截面测量</category>
+      <category>中微子振荡分析</category>
+      <category>事件发生器调优</category>
+      <category>核效应建模</category>
+      <pubDate>Fri, 11 Dec 2026 14:16:10 +0000</pubDate>
+    </item>
+    <item>
       <title>Modeling the accidental coincidence background for low-energy nuclear-recoil searches with the LUX-ZEPLIN experiment</title>
       <link>https://arxiv.org/abs/2612.11993</link>
       <description>直接针对中微子/暗物质实验本底建模，在LZ数据上验证并用于CEνNS证据</description>
@@ -2502,20 +2921,6 @@
       <category>核效应</category>
       <category>模型验证</category>
       <pubDate>Fri, 11 Dec 2026 14:28:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>First Measurement of Electron Neutrino Cross Sections in Kinematic Imbalance Variables using the MicroBooNE Detector</title>
-      <link>https://inspirehep.net/literature/3241216</link>
-      <description>直接报告MicroBooNE电子中微子截面测量，属实验中微子核心研究。</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用MicroBooNE液氩TPC首次测量电子中微子带电流微分截面随运动学失衡变量的变化&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;1.00；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接报告MicroBooNE电子中微子截面测量，属实验中微子核心研究。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (submitter)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法总结（摘要分析）：&lt;/strong&gt;该论文利用MicroBooNE液氩TPC在Booster中微子束1.3×10^21 POT数据，首次测量氩核上带电电流电子中微子散射随运动学失衡变量的通量积分微分截面。选取末态仅含一个可见电子、一个可见质子和无可见π介子的样本，得到139个候选数据事件，选择效率17.3%、纯度63.0%。测量结果与多种中微子事件产生器配置比较，在预期末态相互作用影响较弱的相空间区域发现模型与数据存在差异，为SBN和DUNE改进电子中微子相互作用建模提供基准。&lt;/p&gt;&lt;h4&gt;摘要中报告的结论&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;首次在MicroBooNE上测量带电电流电子中微子与氩核散射随运动学失衡变量变化的通量积分微分截面。&lt;/li&gt;&lt;li&gt;分析使用对应1.3×10^21质子打靶的完整数据集，样本含139个候选数据事件。&lt;/li&gt;&lt;li&gt;事件选择要求末态有一个可见电子、一个可见质子和无可见π介子，选择效率为17.3%，纯度为63.0%。&lt;/li&gt;&lt;li&gt;测量截面与多种中微子事件产生器配置比较，在预期末态相互作用影响较弱的相空间区域发现模型预测与数据存在差异。&lt;/li&gt;&lt;li&gt;该测量为SBN和DUNE改进电子中微子相互作用建模提供新基准。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;对高能实验物理的潜在帮助&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;迁移设想：用机器学习改进电子中微子事件选择与背景抑制，以提升样本纯度或效率，但需在真实数据上验证。&lt;/li&gt;&lt;li&gt;迁移设想：用机器学习辅助微分截面 unfold 和协方差估计，处理探测器响应与背景扣除，但不得预设其能降低系统误差。&lt;/li&gt;&lt;li&gt;迁移设想：利用运动学失衡变量训练模型区分核效应、多核子过程与末态相互作用，用于事件产生器调参。&lt;/li&gt;&lt;li&gt;迁移设想：将此类电子中微子截面测量作为SBN/DUNE近远端振荡分析的相互作用模型约束输入。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;迁移风险&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;摘要未说明系统误差、协方差矩阵、unfold 正则化及 nuisance 参数处理，需查阅全文确认；任何ML迁移都需重新评估这些处理。&lt;/li&gt;&lt;li&gt;摘要未说明通量不确定度、探测器校准、能量响应和模拟到数据的修正细节，需核查。&lt;/li&gt;&lt;li&gt;样本限定为单电子单质子无π末态，ML模型向其他末态、能量或探测器几何迁移存在泛化风险。&lt;/li&gt;&lt;li&gt;模型与数据的差异可能混杂核效应、末态相互作用、通量与探测器响应，ML方法不自动消除这些混杂。&lt;/li&gt;&lt;li&gt;摘要未说明负权事件或事件产生器权重的处理；若用于ML训练或重加权需专门核查。&lt;/li&gt;&lt;li&gt;运动学失衡变量依赖可见粒子重建和束流方向，迁移到不同束流配置或LArTPC几何需检验。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;最小验证方案：&lt;/strong&gt;最小可行方案：在MicroBooNE数据上复现传统选择与截面结果；用模拟伪数据和分run/POT切分验证ML选择或unfold，比较效率、纯度、迁移矩阵与协方差；进行通量、校准、FSI等系统变体；报告权重与负权处理；在独立样本或SBN/DUNE前检验泛化。&lt;/p&gt;&lt;p&gt;&lt;a href="https://inspirehep.net/literature/3241216"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+INSPIRE%3A3241216+First+Measurement+of+Electron+Neutrino+Cross+Sections+in+Kinematic+Imbalance+Var&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BINSPIRE%3A3241216%5D%28https%3A%2F%2Finspirehep.net%2Fliterature%2F3241216%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Ainspire%3A3241216%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A1.00%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · inspire:Experiment-HEP&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">inspire:3241216:hepml-v1</guid>
-      <category>inspire:Experiment-HEP</category>
-      <category>track:hep_application</category>
-      <category>中微子截面测量</category>
-      <category>中微子振荡分析</category>
-      <category>事件发生器调优</category>
-      <category>核效应建模</category>
-      <pubDate>Fri, 11 Dec 2026 14:16:10 +0000</pubDate>
     </item>
     <item>
       <title>GPU-accelerated spectrum reweighting for new-physics searches in solar neutrino--electron scattering</title>
@@ -4196,448 +4601,6 @@
       <category>中微子混合参数限制</category>
       <category>重中性轻子搜索</category>
       <pubDate>Mon, 04 Dec 2017 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Search for heavy neutral lepton production in K+ decays to positrons</title>
-      <link>https://arxiv.org/abs/2005.09575</link>
-      <description>直接报告NA62实验中微子相关搜寻结果，给出混合矩阵元上限并排除BBN偏好区间，属重要实验测量</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用NA62实验2017-2018数据搜寻K+→e+N衰变中的重中性轻子，对扩展中微子混合矩阵元|U_e4|^2设定上限&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.90；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接报告NA62实验中微子相关搜寻结果，给出混合矩阵元上限并排除BBN偏好区间，属重要实验测量&lt;/p&gt;&lt;p&gt;&lt;strong&gt;出版信息（来源记录）：&lt;/strong&gt;Phys.Lett.B 807 (2020) 135599&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (Elsevier B.V.)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2005.09575"&gt;论文页面&lt;/a&gt; · &lt;a href="https://doi.org/10.1016/j.physletb.2020.135599"&gt;DOI&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/1797041"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2005.09575+Search+for+heavy+neutral+lepton+production+in+K%2B+decays+to+positrons&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2005.09575%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2005.09575%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2005.09575%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.90%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex, inspire:Experiment-HEP&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">arxiv:2005.09575:hepml-v1</guid>
-      <category>hep-ex</category>
-      <category>inspire:Experiment-HEP</category>
-      <category>track:hep_application</category>
-      <category>中微子混合参数限制</category>
-      <category>稀有K衰变分析</category>
-      <category>重中性轻子搜寻</category>
-      <pubDate>Wed, 20 May 2020 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>First detection of a tagged neutrino in the NA62 experiment</title>
-      <link>https://arxiv.org/abs/2412.04033</link>
-      <description>NA62首次标记中微子探测，直接实验中微子物理重要结果，需深入评审</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用K+→μ+νμ衰变标记中微子，通过液氪量能器探测中微子带电流相互作用实现首次标记中微子探测&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.95；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;NA62首次标记中微子探测，直接实验中微子物理重要结果，需深入评审&lt;/p&gt;&lt;p&gt;&lt;strong&gt;出版信息（来源记录）：&lt;/strong&gt;Phys.Lett.B 863 (2025) 139345&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (Elsevier B.V.)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法总结（摘要分析）：&lt;/strong&gt;NA62实验基于2022年数据报告首次探测到一个标记中微子候选事例。该候选事例由K+→μ+νμ衰变标记，带电粒子被重建，中微子则在液氪量能器中通过带电流相互作用被探测。摘要只报告候选事例的首次探测，未给出显著性、本底估计、效率、系统误差或截面等定量结果；该结果属于实验中微子标记与探测方法进展，而非摘要支持的高精度测量。&lt;/p&gt;&lt;h4&gt;摘要中报告的结论&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;基于2022年收集的数据，NA62报告首次探测到一个标记中微子候选事例。&lt;/li&gt;&lt;li&gt;该候选事例对应K+→μ+νμ衰变，带电粒子被重建。&lt;/li&gt;&lt;li&gt;中微子通过液氪量能器中的带电流相互作用被探测。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;对高能实验物理的潜在帮助&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;迁移设想：利用K+→μ+νμ衰变标记中微子，可为中微子-核带电流相互作用截面测量提供运动学约束较强的标记束流，但摘要未报告截面结果。&lt;/li&gt;&lt;li&gt;迁移设想：标记中微子事例可用于液氪量能器能量响应、探测效率和带电流相互作用重建的校准研究，需基于全文数据与模拟验证。&lt;/li&gt;&lt;li&gt;迁移设想：若全文采用多变量或机器学习事例选择，可探索本底抑制与候选事例分类；摘要未说明机器学习方法，不能视为已验证。&lt;/li&gt;&lt;li&gt;迁移设想：该标记方法可服务于未来中微子探测与短基线/衰变束流实验的统计与系统误差研究，但需独立评估本底和接受度。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;迁移风险&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;摘要仅报告一个候选事例的首次探测，不能直接外推为截面、显著性或新物理灵敏度。&lt;/li&gt;&lt;li&gt;液氪量能器能量响应、校准和几何接受度对中微子带电流相互作用探测的影响，摘要未说明，需查阅全文确认。&lt;/li&gt;&lt;li&gt;K+→μ+νμ标记与中微子相互作用的事例关联、μ子/π介子本底和偶然符合的处理，摘要未说明，需全文核实。&lt;/li&gt;&lt;li&gt;模拟与数据差异、系统误差、nuisance参数和协方差矩阵在摘要中未说明，不能据此断言已处理或未处理。&lt;/li&gt;&lt;li&gt;负权事件或复杂本底减法是否适用，摘要未说明，需查全文确认。&lt;/li&gt;&lt;li&gt;任何机器学习改进需独立验证，不能仅因改用机器学习就声称降低系统误差或通过真实数据验证。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;最小验证方案：&lt;/strong&gt;以全文事例选择和盲分析复现候选事例；用控制样本或侧带估计本底与显著性；对液氪量能器能量响应及标记-相互作用关联做数据/模拟闭环；核验系统误差、nuisance参数与协方差处理；若引入机器学习，采用嵌套交叉验证和独立数据闭合并报告与常规选择的一致性及系统误差，不预设性能提升。&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2412.04033"&gt;论文页面&lt;/a&gt; · &lt;a href="https://doi.org/10.1016/j.physletb.2025.139345"&gt;DOI&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/2856232"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2412.04033+First+detection+of+a+tagged+neutrino+in+the+NA62+experiment&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2412.04033%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2412.04033%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2412.04033%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.95%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex, inspire:Experiment-HEP&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">arxiv:2412.04033:hepml-v1</guid>
-      <category>hep-ex</category>
-      <category>inspire:Experiment-HEP</category>
-      <category>track:hep_application</category>
-      <category>中微子带电流相互作用</category>
-      <category>中微子探测与标记</category>
-      <category>事件重建</category>
-      <category>探测器校准与性能</category>
-      <pubDate>Fri, 06 Dec 2024 04:16:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>From Detector Calibration to Discovery Calibration in Liquid-Xenon Astroparticle Experiments</title>
-      <link>https://arxiv.org/abs/2612.10567</link>
-      <description>直接讨论液氙实验中微子与暗物质探测的校准及不确定性传播，与实验方法高度相关</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;液氙TPC探测器校准不确定性传播与联合推断，覆盖核反冲/电子反冲响应及高维前向模型&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.90；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接讨论液氙实验中微子与暗物质探测的校准及不确定性传播，与实验方法高度相关&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.10567"&gt;论文页面&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/3239517"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2612.10567+From+Detector+Calibration+to+Discovery+Calibration+in+Liquid-Xenon+Astroparticle&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2612.10567%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2612.10567%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2612.10567%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.90%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex, inspire:Experiment-HEP&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">arxiv:2612.10567:hepml-v1</guid>
-      <category>hep-ex</category>
-      <category>inspire:Experiment-HEP</category>
-      <category>track:hep_application</category>
-      <category>前向模拟</category>
-      <category>探测器校准</category>
-      <category>本底建模</category>
-      <category>系统误差处理</category>
-      <category>联合拟合</category>
-      <pubDate>Mon, 07 Dec 2026 08:04:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Simulation of Single-Pion Production Reactions Using the ANL-Osaka DCC Model in the NEUT Neutrino Event Generator</title>
-      <link>https://arxiv.org/abs/2612.10281</link>
-      <description>直接改进实验中微子事件产生器中的单π产生模拟，属实验方法与模拟研究</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;在 NEUT 中微子事件产生器中实现 ANL-Osaka DCC 单π产生模型，并加入不变质量上限、Adler 参考系与核束缚能修正&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.95；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接改进实验中微子事件产生器中的单π产生模拟，属实验方法与模拟研究&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.10281"&gt;论文页面&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/3239291"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2612.10281+Simulation+of+Single-Pion+Production+Reactions+Using+the+ANL-Osaka+DCC+Model+in+&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2612.10281%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2612.10281%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2612.10281%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.95%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex, hep-ph, hep-th, inspire:Experiment-HEP, inspire:Phenomenology-HEP, inspire:Theory-HEP&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">arxiv:2612.10281:hepml-v1</guid>
-      <category>hep-ex</category>
-      <category>hep-ph</category>
-      <category>hep-th</category>
-      <category>inspire:Experiment-HEP</category>
-      <category>inspire:Phenomenology-HEP</category>
-      <category>inspire:Theory-HEP</category>
-      <category>track:hep_application</category>
-      <category>中微子事件产生模拟</category>
-      <category>单π产生截面建模</category>
-      <category>核靶相互作用建模</category>
-      <category>精确物理分析</category>
-      <pubDate>Mon, 07 Dec 2026 03:54:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>RockCube: A meter-scale natural observatory for ultra-high-energy neutrinos with billion-year exposure</title>
-      <link>https://arxiv.org/abs/2612.11083</link>
-      <description>新式岩石古探测器概念，面向超高能中微子Glashow共振识别，有模拟验证</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用古岩石中核反冲径迹的空间关联识别Glashow共振事件，以岩盐为基准开展模拟研究&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.72；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;新式岩石古探测器概念，面向超高能中微子Glashow共振识别，有模拟验证&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.11083"&gt;论文页面&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/3239559"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2612.11083+RockCube%3A+A+meter-scale+natural+observatory+for+ultra-high-energy+neutrinos+with&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2612.11083%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2612.11083%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2612.11083%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.72%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · astro-ph.HE, hep-ex, hep-ph, inspire:Astrophysics, inspire:Experiment-HEP, inspire:Phenomenology-HEP&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">arxiv:2612.11083:hepml-v1</guid>
-      <category>astro-ph.HE</category>
-      <category>hep-ex</category>
-      <category>hep-ph</category>
-      <category>inspire:Astrophysics</category>
-      <category>inspire:Experiment-HEP</category>
-      <category>inspire:Phenomenology-HEP</category>
-      <category>track:hep_application</category>
-      <category>中微子探测</category>
-      <category>事件重建</category>
-      <category>本底鉴别</category>
-      <pubDate>Mon, 07 Dec 2026 13:45:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>One person's background is another's signal: precision $\boldsymbol{\beta}$-spectroscopy with the $^{14}$C events of Borexino and JUNO</title>
-      <link>https://arxiv.org/abs/2612.10633</link>
-      <description>直接报告中微子实验数据对β谱及新物理的测量潜力，属重要实验结果，值得细读。</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用Borexino与JUNO液闪探测器积累的14C β衰变谱，投影对弱磁性及轻新物理（keV惰性中微子、轻媒介子）的测量灵敏度&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.92；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接报告中微子实验数据对β谱及新物理的测量潜力，属重要实验结果，值得细读。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法总结（摘要分析）：&lt;/strong&gt;论文基于Borexino已积累约10^10个和JUNO预期约10^12个14C β衰变事件，利用已发表的计数率、曝光量和探测器分辨率，投影低能β谱对弱磁性/CVC检验及keV惰性中微子、轻媒介子等新物理的灵敏度。作者称JUNO有望将弱磁性贡献测定到0.4%，比当前最好测量好十五倍，前提是低能谱完成校准并公开；无需专用运行。该工作为灵敏度投影，非真实数据新物理测量。&lt;/p&gt;&lt;h4&gt;摘要中报告的结论&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;液闪中微子探测器记录内禀14C β衰变，Borexino有O(10^10)事件在存储中，JUNO将积累O(10^12)，多于专用β谱仪的O(10^7)。&lt;/li&gt;&lt;li&gt;作者使用已发表的计数率、曝光量和探测器分辨率投影这些数据集的灵敏度。&lt;/li&gt;&lt;li&gt;14C跃迁适合测量弱磁性并检验标准模型的CVC假设。&lt;/li&gt;&lt;li&gt;JUNO有望以0.4%精度确定弱磁性对β衰变谱的贡献，比当前最好测量好十五倍，前提是低能谱被校准并释放。&lt;/li&gt;&lt;li&gt;在形状因子由CVC关系固定时，同一谱可探测与νe混合的keV惰性中微子以及neutrinophilic赝标量或矢量媒介子。&lt;/li&gt;&lt;li&gt;无需专用实验运行，因为数据已存在或将作为标准运行副产物收集。&lt;/li&gt;&lt;li&gt;摘要将上述结果表述为基于发表参数的投影/预期灵敏度，而非已完成的真实数据新物理测量。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;对高能实验物理的潜在帮助&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;在Borexino/JUNO的14C谱分析中建立包含能量刻度、分辨率、低能阈值和本底协方差的谱拟合，用于弱磁性/CVC与轻新物理联合约束。&lt;/li&gt;&lt;li&gt;将14C作为原位校准源，交叉检验液闪探测器低能响应并评估模拟到数据的偏移。&lt;/li&gt;&lt;li&gt;把投影方法扩展到其他高统计β发射体或液闪实验的低能谱新物理搜索。&lt;/li&gt;&lt;li&gt;若引入机器学习，仅作为谱形建模或本底分类辅助，不能据此声称减少系统误差或已通过真实数据验证。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;迁移风险&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;投影依赖已发表率、曝光和分辨率；真实JUNO低能谱校准与公开状态摘要未说明，需查阅全文确认。&lt;/li&gt;&lt;li&gt;CVC固定形状因子是探测轻新物理的前提；若释放形状因子自由度，灵敏度与参数简并需重新评估。&lt;/li&gt;&lt;li&gt;14C是亚MeV太阳中微子本底，本底模型、能标非线性、分辨率及nuisance参数处理摘要未说明，需查全文确认。&lt;/li&gt;&lt;li&gt;模拟到数据偏移、探测器几何和顶点重建对低能谱形的影响摘要未说明，需核查。&lt;/li&gt;&lt;li&gt;负权事件、协方差构建和系统误差预算摘要未说明，不能据此断言已处理或未处理。&lt;/li&gt;&lt;li&gt;推理延迟与本文投影无关；若未来在线应用需另行验证。&lt;/li&gt;&lt;li&gt;上述应用为迁移设想，不是论文已验证事实。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;最小验证方案：&lt;/strong&gt;最小可行验证：用Borexino公开14C谱与JUNO模拟/校准数据复现论文投影；先固定CVC形状因子拟合能标、分辨率、阈值和本底nuisance，注入弱磁性、keV惰性中微子及轻媒介子信号做灵敏度闭环；比较有无系统误差协方差和模拟到数据修正后的0.4%精度；所有结论限定为投影，待真实JUNO低能谱校准释放后验证。&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.10633"&gt;论文页面&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/3239543"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2612.10633+One+person%27s+background+is+another%27s+signal%3A+precision+%24%5Cboldsymbol%7B%5Cbeta%7D%24-spec&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2612.10633%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2612.10633%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2612.10633%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.92%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex, hep-ph, inspire:Experiment-HEP, inspire:Experiment-Nucl, inspire:Phenomenology-HEP, inspire:Theory-Nucl, nucl-ex, nucl-th&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">arxiv:2612.10633:hepml-v1</guid>
-      <category>hep-ex</category>
-      <category>hep-ph</category>
-      <category>inspire:Experiment-HEP</category>
-      <category>inspire:Experiment-Nucl</category>
-      <category>inspire:Phenomenology-HEP</category>
-      <category>inspire:Theory-Nucl</category>
-      <category>nucl-ex</category>
-      <category>nucl-th</category>
-      <category>track:hep_application</category>
-      <category>β衰变谱精确测量</category>
-      <category>惰性中微子搜寻</category>
-      <category>本底再利用作为信号</category>
-      <category>能谱校准与形状因子拟合</category>
-      <category>轻新物理检验</category>
-      <pubDate>Mon, 07 Dec 2026 08:55:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>New constraints on hadronic Galactic sources using IceCube data</title>
-      <link>https://arxiv.org/abs/2612.09729</link>
-      <description>直接使用IceCube中微子数据约束银河系强子源，属于实验中微子研究</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;方法雷达&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用IceCube中微子数据约束银河系强子源模型，结合LHAASO最新宇宙线质子谱更新扩散中微子成分，并拟合源中强子贡献比例&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.90；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接使用IceCube中微子数据约束银河系强子源，属于实验中微子研究&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (arXiv)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.09729"&gt;论文页面&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/3239200"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2612.09729+New+constraints+on+hadronic+Galactic+sources+using+IceCube+data&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2612.09729%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2612.09729%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2612.09729%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9A%E6%96%B9%E6%B3%95%E9%9B%B7%E8%BE%BE%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.90%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · astro-ph.HE, inspire:Astrophysics&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">arxiv:2612.09729:hepml-v1</guid>
-      <category>astro-ph.HE</category>
-      <category>inspire:Astrophysics</category>
-      <category>track:method_radar</category>
-      <category>中微子天体物理</category>
-      <category>参数约束</category>
-      <category>模型拟合</category>
-      <pubDate>Tue, 08 Dec 2026 08:22:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>PhyTS: A Benchmark for Weak-Signal Recovery in Physics Time Series</title>
-      <link>https://arxiv.org/abs/2612.10394</link>
-      <description>含中微子质量测定时序数据，构建弱信号恢复基准，对HEP时序分析有明确迁移价值</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;构建跨领域物理时间序列基准，含去噪、弱信号恢复与参数推断任务及评测协议&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.80；&lt;strong&gt;证据等级：&lt;/strong&gt;transferable&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;含中微子质量测定时序数据，构建弱信号恢复基准，对HEP时序分析有明确迁移价值&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.10394"&gt;论文页面&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/3239281"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2612.10394+PhyTS%3A+A+Benchmark+for+Weak-Signal+Recovery+in+Physics+Time+Series&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2612.10394%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2612.10394%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2612.10394%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.80%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Atransferable%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · astro-ph.IM, cs.LG, gr-qc, hep-ex, inspire:Computing, inspire:Experiment-HEP, inspire:Experiment-Nucl, inspire:Gravitation and Cosmology, inspire:Instrumentation, nucl-ex&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">arxiv:2612.10394:hepml-v1</guid>
-      <category>ML benchmark</category>
-      <category>astro-ph.IM</category>
-      <category>cs.LG</category>
-      <category>denoising</category>
-      <category>gr-qc</category>
-      <category>hep-ex</category>
-      <category>inspire:Computing</category>
-      <category>inspire:Experiment-HEP</category>
-      <category>inspire:Experiment-Nucl</category>
-      <category>inspire:Gravitation and Cosmology</category>
-      <category>inspire:Instrumentation</category>
-      <category>nucl-ex</category>
-      <category>parameter inference</category>
-      <category>track:hep_application</category>
-      <category>weak signal recovery</category>
-      <pubDate>Mon, 07 Dec 2026 05:55:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>Final KARMEN results on neutrino oscillations and neutrino nucleus interactions in the energy regime of supernovae</title>
-      <link>https://inspirehep.net/literature/686284</link>
-      <description>KARMEN最终结果直接报告中微子振荡限制与截面测量，属重要实验数据</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;中微子振荡搜寻与中微子-核截面测量，覆盖中性流与带电流反应及束流相关本底分析&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.95；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;KARMEN最终结果直接报告中微子振荡限制与截面测量，属重要实验数据&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (record)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://inspirehep.net/literature/686284"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+INSPIRE%3A686284+Final+KARMEN+results+on+neutrino+oscillations+and+neutrino+nucleus+interactions+&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BINSPIRE%3A686284%5D%28https%3A%2F%2Finspirehep.net%2Fliterature%2F686284%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Ainspire%3A686284%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.95%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · inspire:Astrophysics, inspire:Experiment-HEP&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">inspire:686284:hepml-v1</guid>
-      <category>inspire:Astrophysics</category>
-      <category>inspire:Experiment-HEP</category>
-      <category>track:hep_application</category>
-      <category>中微子-核相互作用截面</category>
-      <category>中微子振荡</category>
-      <category>中性流/带电流测量</category>
-      <category>本底与系统误差</category>
-      <pubDate>Thu, 30 Jun 2005 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bayesian inference of supernova neutrino spectra with multiple detectors</title>
-      <link>https://arxiv.org/abs/2305.00392</link>
-      <description>直接面向超新星中微子能谱测量，联合多探测器贝叶斯反演并探讨质量序探针，属实验中微子研究</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用贝叶斯推断联合Hyper-K、DUNE、RES-NOVA多探测器多反应道模拟数据，反演银河系超新星各味中微子能谱参数&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.92；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接面向超新星中微子能谱测量，联合多探测器贝叶斯反演并探讨质量序探针，属实验中微子研究&lt;/p&gt;&lt;p&gt;&lt;strong&gt;出版信息（来源记录）：&lt;/strong&gt;JCAP 09 (2023) 040&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (IOP)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法总结（摘要分析）：&lt;/strong&gt;该文用贝叶斯推断，联合Hyper-K（质子反β衰变与电子弹性散射）、DUNE（氩带电流吸收）和RES-NOVA（铅相干弹性散射）多个反应道，对10 kpc银河系核坍缩超新星各味中微子能谱参数进行反演。作者以理论谱预测经泊松过程生成伪数据，计算谱参数后验分布，报告非电子味主要谱参数可达百分之几精度，并发现混合诱导的参数相关性对质量序敏感。结果基于模拟数据，未报告真实观测。&lt;/p&gt;&lt;h4&gt;摘要中报告的结论&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;在10 kpc银河系核坍缩超新星假设下，利用Hyper-K、DUNE、RES-NOVA多反应道预测通过泊松过程生成伪数据，并用贝叶斯定理评估理论中微子能谱参数的后验分布。&lt;/li&gt;&lt;li&gt;对非电子中微子味的主要谱参数（如平均能量和总发射能量），在2σ可信区间达到±1%∼±4%的精度；电子中微子或电子反中微子的不确定度相对较大，且依质量序而定。&lt;/li&gt;&lt;li&gt;参数间相关系数被计算并发现有趣模式；混合诱导的相关性对中微子质量序敏感，可能成为测定质量序的新探针。&lt;/li&gt;&lt;li&gt;以上结论来自模拟/伪数据分析，摘要未报告真实数据结果。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;对高能实验物理的潜在帮助&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;将多探测器多反应道贝叶斯反演框架迁移到真实银河系超新星中微子数据（Hyper-K/DUNE/RES-NOVA）属于待验证应用设想。&lt;/li&gt;&lt;li&gt;在似然中显式加入探测器响应、背景、通量/相互作用/核效应与系统误差 nuisance 参数，并检验多通道协方差和近远端关联，是值得发展的迁移方向。&lt;/li&gt;&lt;li&gt;利用后验参数相关性作为质量序判别统计量，需在包含完整振荡和系统误差的模拟中进一步验证。&lt;/li&gt;&lt;li&gt;可探索将该框架推广到其他瞬变源或不同反应道组合，但需重新评估模型与系统误差。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;迁移风险&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;论文使用泊松伪数据，未报告真实数据；simulation-to-data shift（探测器校准、能量响应、背景、通量归一化与相互作用/核效应）需核查。&lt;/li&gt;&lt;li&gt;摘要未说明系统误差、nuisance 参数、探测器几何/响应矩阵及多探测器协方差的处理，需查阅全文确认。&lt;/li&gt;&lt;li&gt;质量序敏感性来自摘要所述振荡假设下的模拟分析；实际分析需纳入完整振荡与混合参数不确定性。&lt;/li&gt;&lt;li&gt;相关性与精度可能在真实似然、背景和系统误差下退化；不能仅凭方法迁移声称可降低系统误差或已通过真实数据验证。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;最小验证方案：&lt;/strong&gt;最小验证：用同一多通道伪数据框架注入已知谱参数，加入探测器响应、背景和主要 nuisance 参数，做偏差与覆盖度检验；在模拟真实探测器条件下比较有无系统误差时参数后验和质量序判别功效；真实数据应用前不宣称精度。&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2305.00392"&gt;论文页面&lt;/a&gt; · &lt;a href="https://doi.org/10.1088/1475-7516/2023/09/040"&gt;DOI&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/2655655"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2305.00392+Bayesian+inference+of+supernova+neutrino+spectra+with+multiple+detectors&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2305.00392%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2305.00392%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2305.00392%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.92%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · astro-ph.HE, hep-ph, inspire:Astrophysics, inspire:Phenomenology-HEP, nucl-ex, nucl-th&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">arxiv:2305.00392:hepml-v1</guid>
-      <category>astro-ph.HE</category>
-      <category>hep-ph</category>
-      <category>inspire:Astrophysics</category>
-      <category>inspire:Phenomenology-HEP</category>
-      <category>nucl-ex</category>
-      <category>nucl-th</category>
-      <category>track:hep_application</category>
-      <category>中微子质量序判定</category>
-      <category>多探测器联合拟合</category>
-      <category>系统误差与相关性分析</category>
-      <category>贝叶斯参数推断</category>
-      <category>超新星中微子能谱重建</category>
-      <pubDate>Tue, 02 May 2023 03:04:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Measuring the low-energy weak mixing angle with supernova neutrinos</title>
-      <link>https://arxiv.org/abs/2504.02447</link>
-      <description>直接提出实验中微子测量方案并评估预期精度，属实验相关的灵敏度研究</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;方法雷达&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用未来吨级液氩暗物质探测器Argo观测近距超新星中微子，通过CEνNS通道测量低能弱混合角&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.90；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接提出实验中微子测量方案并评估预期精度，属实验相关的灵敏度研究&lt;/p&gt;&lt;p&gt;&lt;strong&gt;出版信息（来源记录）：&lt;/strong&gt;Eur.Phys.J.C 85 (2025) 1184&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (Springer)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法总结（摘要分析）：&lt;/strong&gt;论文提出利用未来吨级液氩暗物质探测器Argo观测距地球约3 kpc内的核心坍缩超新星中微子，通过CEνNS通道测量低能弱混合角sin²θW。作者评估预期精度，指出在动量转移约20 MeV时有望达到几个百分点的测定精度，并认为该测量对电弱理论精确检验及中微子新物理搜索有价值。该工作属预期灵敏度研究，摘要未报告真实数据结果。&lt;/p&gt;&lt;h4&gt;摘要中报告的结论&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;提出利用未来吨级液氩暗物质探测器Argo和近距核心坍缩超新星中微子，通过CEνNS通道测量低能弱混合角sin²θW的方法。&lt;/li&gt;&lt;li&gt;预期在观测距地球约3 kpc内的核心坍缩超新星时，Argo在动量转移约20 MeV处有潜力实现sin²θW的几个百分点测定精度。&lt;/li&gt;&lt;li&gt;该低能弱混合角测量对电弱理论的精确检验以及中微子领域超越标准模型的新物理搜索有价值。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;对高能实验物理的潜在帮助&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;迁移设想：将CEνNS低能弱混合角测量的统计推断框架用于其他中微子源（如反应堆或太阳中微子）的探测器灵敏度研究。&lt;/li&gt;&lt;li&gt;迁移设想：将超新星中微子事件重建、信号与背景分类的机器学习方法迁移到液氩或其他靶探测器的CEνNS分析中，但需在模拟样本上验证。&lt;/li&gt;&lt;li&gt;迁移设想：用剖面似然或贝叶斯方法统一处理超新星通量、CEνNS截面、探测器响应等 nuisance 参数，并评估协方差对sin²θW拟合的影响。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;迁移风险&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;超新星中微子通量模型、距离和发生率的不确定性可能主导低能弱混合角拟合的系统误差。&lt;/li&gt;&lt;li&gt;CEνNS核形状因子、液氩核反冲淬灭因子和低能阈值建模对信号预期影响显著，需在目标探测器条件下重新评估。&lt;/li&gt;&lt;li&gt;液氩探测器的放射性背景、太阳中微子背景和暗物质信号可能影响CEνNS事件选择，摘要未说明背景处理，需查阅全文确认。&lt;/li&gt;&lt;li&gt;摘要未说明系统误差、nuisance 参数、负权事件或校准处理，需查阅全文确认；不能据摘要断言其未处理。&lt;/li&gt;&lt;li&gt;单探测器分析缺乏近远端关联约束，超新星通量不确定度可能与弱混合角信号简并。&lt;/li&gt;&lt;li&gt;若迁移机器学习方法，需警惕simulation-to-data shift以及不同超新星通量模型间的泛化风险。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;最小验证方案：&lt;/strong&gt;最小可行验证：基于公开超新星通量模型和Argo探测器响应构建CEνNS模拟样本，注入不同sin²θW值并运行与论文类似的剖面似然拟合；用伪数据检查参数偏差、区间覆盖和 nuisance 参数约束；扫描低能阈值与背景误判率；若引入机器学习，仅在同一模拟样本做交叉验证，并留出不同通量或探测器响应模型测试泛化能力。所有验证应明确区分模拟预期与真实数据。&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2504.02447"&gt;论文页面&lt;/a&gt; · &lt;a href="https://doi.org/10.1140/epjc/s10052-025-14936-x"&gt;DOI&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/2907643"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2504.02447+Measuring+the+low-energy+weak+mixing+angle+with+supernova+neutrinos&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2504.02447%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2504.02447%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2504.02447%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9A%E6%96%B9%E6%B3%95%E9%9B%B7%E8%BE%BE%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.90%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ph, inspire:Phenomenology-HEP&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">arxiv:2504.02447:hepml-v1</guid>
-      <category>CEνNS信号测量</category>
-      <category>hep-ph</category>
-      <category>inspire:Phenomenology-HEP</category>
-      <category>track:method_radar</category>
-      <category>低能弱混合角精确测量</category>
-      <category>探测器预期灵敏度</category>
-      <category>超新星中微子通量</category>
-      <pubDate>Fri, 04 Apr 2025 04:17:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Neutron Skin in CsI and Low-Energy Effective Weak Mixing Angle from COHERENT Data</title>
-      <link>https://arxiv.org/abs/1902.07625</link>
-      <description>直接分析COHERENT中微子实验数据，拟合中子皮和弱混合角，属实验中微子研究</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;COHERENT CEνNS 数据的一维与二维拟合提取中子皮厚度与低能有效弱混合角&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.95；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接分析COHERENT中微子实验数据，拟合中子皮和弱混合角，属实验中微子研究&lt;/p&gt;&lt;p&gt;&lt;strong&gt;出版信息（来源记录）：&lt;/strong&gt;Phys.Rev.D 100 (2019) 071301&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (APS)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法总结（摘要分析）：&lt;/strong&gt;该文利用COHERENT实验的CsI CEνNS数据，分别做一维与二维拟合，提取中子皮厚度ΔRnp和低能有效弱混合角sin²θW*。一维固定SM弱角得到ΔRnp偏大且不确定度大；二维拟合显示二者强正相关，中心值显著变化但误差仍大，尚不能宣称测定。作者据此强调多维拟合对未来高精度CEνNS分析的重要性，并讨论其对超出SM新物理的启示。&lt;/p&gt;&lt;h4&gt;摘要中报告的结论&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;CEνNS为提取原子核中子皮厚度ΔRnp和低能νN相互作用信息提供了干净途径。&lt;/li&gt;&lt;li&gt;对COHERENT CsI的CEνNS数据做一维拟合、固定sin²θW*=0.23857并改变ΔRnp时，得到ΔRnp≃0.68^{+0.91}_{-1.13} fm，中心值被作者称为不现实地大。&lt;/li&gt;&lt;li&gt;同时改变ΔRnp和sin²θW*的二维拟合给出二者强正相关，中心值变为ΔRnp≃0.24^{+2.30}_{-2.03} fm、sin²θW*=0.21^{+0.13}_{-0.10}。&lt;/li&gt;&lt;li&gt;当前不确定度太大，不能宣称已测定ΔRnp和sin²θW*。&lt;/li&gt;&lt;li&gt;作者认为多维拟合对未来高精度CEνNS数据分析很重要，并讨论了sin²θW*偏离SM值对新物理的启示。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;对高能实验物理的潜在帮助&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;将二维/多维剖面似然或贝叶斯层级拟合迁移到未来CEνNS数据，联合提取中子皮与弱混合角并显式刻画相关性。&lt;/li&gt;&lt;li&gt;把通量归一化、本底、能量响应/淬灭、核形式因子和探测器接受度作为nuisance参数纳入协方差建模。&lt;/li&gt;&lt;li&gt;探索模拟推断或机器学习代理模型加速多维参数扫描与协方差处理，但需以传统拟合为基线独立验证。&lt;/li&gt;&lt;li&gt;在反应堆、加速器中微子CEνNS及其他相干散射实验中复用相关统计框架，并评估近远端联合约束。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;迁移风险&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;ΔRnp与sin²θW*的强正相关会造成参数退化；固定其中一个参数可能产生有偏中心值。&lt;/li&gt;&lt;li&gt;中子皮提取依赖核结构模型和形式因子选择，模型系统误差可能主导低统计量拟合。&lt;/li&gt;&lt;li&gt;低能CEνNS对能量响应、淬灭、阈值和校准敏感；摘要未说明这些处理，需查阅全文确认。&lt;/li&gt;&lt;li&gt;通量归一化、本底和探测器几何/接受度不确定性需协方差建模；摘要未说明其具体处理。&lt;/li&gt;&lt;li&gt;若使用模拟或负权事件训练/加速，需核查simulation-to-data shift和权重处理；摘要未说明。&lt;/li&gt;&lt;li&gt;仅改用机器学习或多维拟合不能自动减小系统误差，也不能替代真实数据验证。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;最小验证方案：&lt;/strong&gt;最小可行验证：在COHERENT公开的CsI CEνNS数据与响应模型上复现一维和二维拟合，加入通量、本底、能量响应、核形式因子等nuisance参数及协方差，做注入测试检查偏差与区间覆盖；比较固定sin²θW*与剖面化sin²θW*的结果，并用替代核模型和校准变体做敏感性分析。任何ML加速方案须在相同数据与系统误差下与传统基线盲比。&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/1902.07625"&gt;论文页面&lt;/a&gt; · &lt;a href="https://doi.org/10.1103/physrevd.100.071301"&gt;DOI&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/1720898"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A1902.07625+Neutron+Skin+in+CsI+and+Low-Energy+Effective+Weak+Mixing+Angle+from+COHERENT+Dat&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A1902.07625%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F1902.07625%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A1902.07625%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.95%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · astro-ph.SR, hep-ph, inspire:Astrophysics, inspire:Experiment-Nucl, inspire:Phenomenology-HEP, inspire:Theory-Nucl, nucl-ex, nucl-th&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">arxiv:1902.07625:hepml-v1</guid>
-      <category>CEνNS 数据分析</category>
-      <category>astro-ph.SR</category>
-      <category>hep-ph</category>
-      <category>inspire:Astrophysics</category>
-      <category>inspire:Experiment-Nucl</category>
-      <category>inspire:Phenomenology-HEP</category>
-      <category>inspire:Theory-Nucl</category>
-      <category>nucl-ex</category>
-      <category>nucl-th</category>
-      <category>track:hep_application</category>
-      <category>中微子-核相干散射</category>
-      <category>参数拟合</category>
-      <category>新物理检验</category>
-      <pubDate>Thu, 21 Feb 2019 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Supernova neutrinos as a precise probe of nuclear neutron skin</title>
-      <link>https://arxiv.org/abs/2210.04534</link>
-      <description>直接关联实验中微子：CEνNS探测与超新星中微子通量，评估RES-NOVA对核中子皮的测量潜力，属预期灵敏度研究。</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用超新星中微子与铅核的相干弹性中微子-核散射（CEνNS）推断中子分布半径与中子皮厚度，基于RES-NOVA冷冻探测器预期灵敏度&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.85；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接关联实验中微子：CEνNS探测与超新星中微子通量，评估RES-NOVA对核中子皮的测量潜力，属预期灵敏度研究。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;出版信息（来源记录）：&lt;/strong&gt;Phys.Rev.D 106 (2022) 123034&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (APS)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2210.04534"&gt;论文页面&lt;/a&gt; · &lt;a href="https://doi.org/10.1103/physrevd.106.123034"&gt;DOI&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/2163183"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2210.04534+Supernova+neutrinos+as+a+precise+probe+of+nuclear+neutron+skin&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2210.04534%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2210.04534%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2210.04534%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.85%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · astro-ph.HE, hep-ph, inspire:Astrophysics, inspire:Experiment-Nucl, inspire:Phenomenology-HEP, inspire:Theory-Nucl, nucl-ex, nucl-th&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">arxiv:2210.04534:hepml-v1</guid>
-      <category>CEνNS信号预测</category>
-      <category>astro-ph.HE</category>
-      <category>hep-ph</category>
-      <category>inspire:Astrophysics</category>
-      <category>inspire:Experiment-Nucl</category>
-      <category>inspire:Phenomenology-HEP</category>
-      <category>inspire:Theory-Nucl</category>
-      <category>nucl-ex</category>
-      <category>nucl-th</category>
-      <category>track:hep_application</category>
-      <category>探测器灵敏度评估</category>
-      <category>系统误差与联合拟合</category>
-      <category>超新星中微子通量建模</category>
-      <pubDate>Tue, 11 Oct 2022 05:13:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Search for heavy neutral leptons in $B$ meson decays at the LHCb experiment</title>
-      <link>https://inspirehep.net/literature/3155081</link>
-      <description>直接报告LHCb实验中微子质量相关HNL搜寻及RICH探测器升级读出研究，属重要实验结果与探测器方法</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;LHCb Run 2 数据中 B 介子衰变搜寻长寿命重中性轻子，利用位移顶点与多变量背景压制；并研究 RICH 探测器噪声缓解与升级二期读出同步&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.85；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接报告LHCb实验中微子质量相关HNL搜寻及RICH探测器升级读出研究，属重要实验结果与探测器方法&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (CERN)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://inspirehep.net/literature/3155081"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+INSPIRE%3A3155081+Search+for+heavy+neutral+leptons+in+%24B%24+meson+decays+at+the+LHCb+experiment&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BINSPIRE%3A3155081%5D%28https%3A%2F%2Finspirehep.net%2Fliterature%2F3155081%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Ainspire%3A3155081%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.85%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · inspire:Experiment-HEP, inspire:Instrumentation&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">inspire:3155081:hepml-v1</guid>
-      <category>inspire:Experiment-HEP</category>
-      <category>inspire:Instrumentation</category>
-      <category>track:hep_application</category>
-      <category>位移顶点重建</category>
-      <category>多变量背景压制</category>
-      <category>探测器读出与校准</category>
-      <category>粒子鉴别</category>
-      <category>系统误差</category>
-      <category>重中性轻子搜寻</category>
-      <pubDate>Wed, 13 May 2026 17:58:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Measurement of the production cross section of 31 GeV/c protons on carbon via beam attenuation in a 90-cm-long target</title>
-      <link>https://inspirehep.net/literature/2915473</link>
-      <description>NA61/SHINE直接测量T2K靶材的质子产生截面，用于降低中微子通量系统误差，属实验通量研究</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用90 cm厚碳靶中的束流衰减测量31 GeV/c质子-碳产生截面，以约束中微子通量模拟&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.95；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;NA61/SHINE直接测量T2K靶材的质子产生截面，用于降低中微子通量系统误差，属实验通量研究&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (CERN)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://inspirehep.net/literature/2915473"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+INSPIRE%3A2915473+Measurement+of+the+production+cross+section+of+31+GeV%2Fc+protons+on+carbon+via+be&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BINSPIRE%3A2915473%5D%28https%3A%2F%2Finspirehep.net%2Fliterature%2F2915473%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Ainspire%3A2915473%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.95%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · inspire:Experiment-HEP, inspire:Experiment-Nucl&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">inspire:2915473:hepml-v1</guid>
-      <category>inspire:Experiment-HEP</category>
-      <category>inspire:Experiment-Nucl</category>
-      <category>track:hep_application</category>
-      <category>中微子通量预测</category>
-      <category>强子产生截面测量</category>
-      <category>系统误差减小</category>
-      <category>蒙特卡洛模拟重加权</category>
-      <pubDate>Fri, 25 Apr 2025 06:14:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Measurement of the $Z_\gamma$ production cross section in the $Z \to \nu \bar \nu$ channel and limits on anomalous triple neutral gauge couplings in proton-proton collisions at $\sqrt {s}$ = 13 TeV with the CMS experiment at the LHC</title>
-      <link>https://inspirehep.net/literature/2643635</link>
-      <description>直接报告CMS实验中微子相关过程测量，属于重要实验结果，值得深入阅读。</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;测量Z(→νν)γ产生截面并限制反常中性三重规范耦合，使用多变量技术识别光子，新算法排除束晕事件，最大似然拟合光子横动量分布。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.90；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接报告CMS实验中微子相关过程测量，属于重要实验结果，值得深入阅读。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (Trieste U)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://inspirehep.net/literature/2643635"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+INSPIRE%3A2643635+Measurement+of+the+%24Z_%5Cgamma%24+production+cross+section+in+the+%24Z+%5Cto+%5Cnu+%5Cbar+%5Cn&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BINSPIRE%3A2643635%5D%28https%3A%2F%2Finspirehep.net%2Fliterature%2F2643635%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Ainspire%3A2643635%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.90%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · inspire:Experiment-HEP&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">inspire:2643635:hepml-v1</guid>
-      <category>inspire:Experiment-HEP</category>
-      <category>track:hep_application</category>
-      <category>光子鉴别</category>
-      <category>反常耦合限制</category>
-      <category>截面测量</category>
-      <category>最大似然拟合</category>
-      <category>背景排除</category>
-      <pubDate>Sat, 18 Mar 2023 21:04:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>PIONEER: Studies of Rare Pion Decays</title>
-      <link>https://arxiv.org/abs/2203.01981</link>
-      <description>PIONEER实验直接测量稀有π衰变，涉及轻子味普适性检验与CKM幺正性，属实验中微子与精密测量相关研究</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;稀有π介子衰变实验设计，精确测量R_e/μ分支比和πβ衰变，检验轻子味普适性与CKM幺正性&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.95；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;PIONEER实验直接测量稀有π衰变，涉及轻子味普适性检验与CKM幺正性，属实验中微子与精密测量相关研究&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (arXiv)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2203.01981"&gt;论文页面&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/2046439"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2203.01981+PIONEER%3A+Studies+of+Rare+Pion+Decays&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2203.01981%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2203.01981%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2203.01981%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.95%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex, hep-ph, inspire:Experiment-HEP, inspire:Instrumentation, physics.ins-det&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">arxiv:2203.01981:hepml-v1</guid>
-      <category>CKM矩阵元测量</category>
-      <category>hep-ex</category>
-      <category>hep-ph</category>
-      <category>inspire:Experiment-HEP</category>
-      <category>inspire:Instrumentation</category>
-      <category>physics.ins-det</category>
-      <category>track:hep_application</category>
-      <category>事例重建</category>
-      <category>稀有衰变测量</category>
-      <category>轻子味普适性检验</category>
-      <category>量能器设计</category>
-      <pubDate>Mon, 07 Mar 2022 02:42:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>The design, construction, and commissioning of the KATRIN experiment</title>
-      <link>https://arxiv.org/abs/2103.04755</link>
-      <description>直接报告中微子质量实验装置与首次测量运行调试，属实验装置类核心文献。</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;KATRIN实验的设计、建造与调试，包括束线组件、长期稳定控制及调试过程&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.97；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接报告中微子质量实验装置与首次测量运行调试，属实验装置类核心文献。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;出版信息（来源记录）：&lt;/strong&gt;JINST 16 (2021) T08015&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (IOP)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法总结（摘要分析）：&lt;/strong&gt;KATRIN 旨在以直接且模型无关的方式测定绝对中微子质量。本文回顾自技术设计报告以来束线各硬件的研制与完成情况，报告截至首次中微子质量测量运行的全束线状态、长期稳定控制能力以及各部件调试活动；摘要称这些进展最终促成全束线运行下的首批中微子质量结果，并重申 0.2 eV（90% C.L.）灵敏度目标。摘要未给出统计或机器学习方法及具体测量数值。&lt;/p&gt;&lt;h4&gt;摘要中报告的结论&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;KATRIN 的目标是直接且模型无关地测定绝对中微子质量尺度。&lt;/li&gt;&lt;li&gt;技术设计报告描述了硬件设计及达到 0.2 eV（90% C.L.）中微子质量灵敏度目标的要求。&lt;/li&gt;&lt;li&gt;自技术设计报告以来取得显著进展，并最终在全束线运行下发表了首批中微子质量结果。&lt;/li&gt;&lt;li&gt;本文记录截至首次中微子质量测量运行的所有已完成束线部件状态。&lt;/li&gt;&lt;li&gt;论文展示了对这些部件进行可靠且长期稳定控制的能力，并给出各部件调试活动的细节。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;对高能实验物理的潜在帮助&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;迁移设想：利用调试期与首批运行数据建立束线慢控制与探测器遥测的无监督异常检测，辅助长期稳定运行；需与传统报警和人工巡检对比。&lt;/li&gt;&lt;li&gt;迁移设想：以数据驱动方法构建探测器能量响应与束线状态的校准模型，并在中微子质量拟合中传播协方差与 nuisance 参数。&lt;/li&gt;&lt;li&gt;迁移设想：用分层或状态空间模型估计长期漂移与运行条件变化，将调试数据用于系统误差评估；不预设其能降低系统误差。&lt;/li&gt;&lt;li&gt;迁移设想：将调试期数据用于模拟-数据差异诊断和协方差建模，服务于全束线分析中的响应与背景不确定性核查。&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;迁移风险&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;摘要未说明任何统计或机器学习方法；上述迁移均为设想，不能视为已在 KATRIN 中验证。&lt;/li&gt;&lt;li&gt;长期稳定控制能力的演示不等同于机器学习异常检测或校准模型已验证；误报可能干扰运行。&lt;/li&gt;&lt;li&gt;摘要未说明系统误差、nuisance 参数、能量响应校准及模拟-数据差异的处理，需查阅全文确认。&lt;/li&gt;&lt;li&gt;首批测量运行条件可能与后续运行存在漂移，迁移模型需核查 simulation-to-data shift 与时间外推风险。&lt;/li&gt;&lt;li&gt;摘要未说明探测器几何、束线几何与协方差关联的建模细节，相关迁移需全文核查。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;最小验证方案：&lt;/strong&gt;最小可行验证：在调试与首批运行数据上按时间分块，以传统慢控制阈值和校准流程为基线；对候选异常检测或响应校准做盲测，报告误报率、漂移检测延迟及与常规协方差的一致性；在中微子质量拟合中剖面 nuisance 参数，比较有无该辅助模型的偏差与覆盖度，并仅在独立运行段复现后才用于物理结果。&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2103.04755"&gt;论文页面&lt;/a&gt; · &lt;a href="https://doi.org/10.1088/1748-0221/16/08/t08015"&gt;DOI&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/1850546"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2103.04755+The+design%2C+construction%2C+and+commissioning+of+the+KATRIN+experiment&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2103.04755%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2103.04755%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2103.04755%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.97%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex, inspire:Experiment-HEP, inspire:Instrumentation, physics.ins-det&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">arxiv:2103.04755:hepml-v1</guid>
-      <category>hep-ex</category>
-      <category>inspire:Experiment-HEP</category>
-      <category>inspire:Instrumentation</category>
-      <category>physics.ins-det</category>
-      <category>track:hep_application</category>
-      <category>中微子质量直接测量</category>
-      <category>探测器与束线校准</category>
-      <category>系统误差控制</category>
-      <pubDate>Tue, 09 Mar 2021 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Neutrino beams at ultra high energy proton colliders on the basis of focusing single crystals</title>
-      <link>https://inspirehep.net/literature/1813948</link>
-      <description>直接讨论中微子束产生方案，与实验中微子通量相关</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;方法雷达&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用聚焦弯曲单晶产生超高能质子对撞机中微子束的可行性研究&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.80；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接讨论中微子束产生方案，与实验中微子通量相关&lt;/p&gt;&lt;p&gt;&lt;strong&gt;出版信息（来源记录）：&lt;/strong&gt;Nucl.Phys.A 1003 (2020) 122012&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (Elsevier)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://inspirehep.net/literature/1813948"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://doi.org/10.1016/j.nuclphysa.2020.122012"&gt;DOI&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+DOI%3A10.1016%2Fj.nuclphysa.2020.122012+Neutrino+beams+at+ultra+high+energy+proton+colliders+on+the+basis+of+focusing+si&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BDOI%3A10.1016%2Fj.nuclphysa.2020.122012%5D%28https%3A%2F%2Finspirehep.net%2Fliterature%2F1813948%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Adoi%3A10.1016%2Fj.nuclphysa.2020.122012%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9A%E6%96%B9%E6%B3%95%E9%9B%B7%E8%BE%BE%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.80%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · inspire:Accelerators&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">doi:10.1016/j.nuclphysa.2020.122012:hepml-v1</guid>
-      <category>inspire:Accelerators</category>
-      <category>track:method_radar</category>
-      <category>中微子束产生</category>
-      <category>加速器中微子</category>
-      <pubDate>Mon, 31 Aug 2020 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>New method for the generation of neutrino beams at accelerators</title>
-      <link>https://inspirehep.net/literature/1760042</link>
-      <description>直接面向实验中微子束流产生与通量，属实验装置方案研究</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;方法雷达&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;提出基于晶体聚焦装置产生加速器中微子束的新方案，并计算中微子通量同传统方案比较&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.85；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接面向实验中微子束流产生与通量，属实验装置方案研究&lt;/p&gt;&lt;p&gt;&lt;strong&gt;出版信息（来源记录）：&lt;/strong&gt;Int.J.Mod.Phys.A 34 (2019) 1950159&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (WSP)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://inspirehep.net/literature/1760042"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://doi.org/10.1142/s0217751x19501598"&gt;DOI&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+DOI%3A10.1142%2Fs0217751x19501598+New+method+for+the+generation+of+neutrino+beams+at+accelerators&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BDOI%3A10.1142%2Fs0217751x19501598%5D%28https%3A%2F%2Finspirehep.net%2Fliterature%2F1760042%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Adoi%3A10.1142%2Fs0217751x19501598%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9A%E6%96%B9%E6%B3%95%E9%9B%B7%E8%BE%BE%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.85%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · inspire:Accelerators&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">doi:10.1142/s0217751x19501598:hepml-v1</guid>
-      <category>inspire:Accelerators</category>
-      <category>track:method_radar</category>
-      <category>中微子束流产生</category>
-      <category>束流线设计</category>
-      <category>通量计算</category>
-      <pubDate>Tue, 22 Oct 2019 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>High energy neutrino beam generation based on crystal optics</title>
-      <link>https://arxiv.org/abs/1807.02636</link>
-      <description>直接面向加速器中微子束流产生与通量计算，属中微子实验基础设施研究</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用弯曲单晶聚焦与接受π介子束，计算6.5 TeV质子束产生的高能中微子通量&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.70；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接面向加速器中微子束流产生与通量计算，属中微子实验基础设施研究&lt;/p&gt;&lt;p&gt;&lt;strong&gt;出版信息（来源记录）：&lt;/strong&gt;Nucl.Instrum.Meth.A 910 (2018) 9&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (Elsevier)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/1807.02636"&gt;论文页面&lt;/a&gt; · &lt;a href="https://doi.org/10.1016/j.nima.2018.08.116"&gt;DOI&lt;/a&gt; · &lt;a href="https://inspirehep.net/literature/1681432"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A1807.02636+High+energy+neutrino+beam+generation+based+on+crystal+optics&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A1807.02636%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F1807.02636%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A1807.02636%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.70%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex, inspire:Accelerators, inspire:Experiment-HEP, physics.acc-ph&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">arxiv:1807.02636:hepml-v1</guid>
-      <category>hep-ex</category>
-      <category>inspire:Accelerators</category>
-      <category>inspire:Experiment-HEP</category>
-      <category>physics.acc-ph</category>
-      <category>track:hep_application</category>
-      <category>中微子束流产生</category>
-      <category>束流聚焦</category>
-      <category>通量计算</category>
-      <pubDate>Tue, 10 Jul 2018 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Applications of High Speed Configurable Logic Devices in Modern Particle Physics Experiments</title>
-      <link>https://inspirehep.net/literature/1853952</link>
-      <description>描述NEMO中微子望远镜读出电子学和MAPS测试束，属直接实验硬件与重建相关工作</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;用于中微子望远镜与MAPS顶点探测器的FPGA混合信号采集板及读出固件开发&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.78；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;描述NEMO中微子望远镜读出电子学和MAPS测试束，属直接实验硬件与重建相关工作&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (CERN)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://inspirehep.net/literature/1853952"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+INSPIRE%3A1853952+Applications+of+High+Speed+Configurable+Logic+Devices+in+Modern+Particle+Physics&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BINSPIRE%3A1853952%5D%28https%3A%2F%2Finspirehep.net%2Fliterature%2F1853952%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Ainspire%3A1853952%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.78%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · inspire:Instrumentation&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">inspire:1853952:hepml-v1</guid>
-      <category>inspire:Instrumentation</category>
-      <category>track:hep_application</category>
-      <category>前端读出</category>
-      <category>探测器校准</category>
-      <category>数据采集</category>
-      <category>触发</category>
-      <pubDate>Sun, 28 Mar 2021 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Optical imaging in dual-phase xenon time projection chambers for neutrinoless double beta decay searches</title>
-      <link>https://arxiv.org/abs/2610.26739</link>
-      <description>直接面向0νββ实验的探测器升级与模拟性能，非中微子振荡但属实验装置与本底物理，值得进一步阅读</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;为双相氙TPC设计广角光学成像系统，通过成像气体电致发光光实现MeV信号的毫米级横向位置分辨，模拟评估其对0νββ本底多散射排除的性能&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.60；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接面向0νββ实验的探测器升级与模拟性能，非中微子振荡但属实验装置与本底物理，值得进一步阅读&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;arXiv&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2610.26739"&gt;论文页面&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+arXiv%3A2610.26739+Optical+imaging+in+dual-phase+xenon+time+projection+chambers+for+neutrinoless+do&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BarXiv%3A2610.26739%5D%28https%3A%2F%2Farxiv.org%2Fabs%2F2610.26739%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Aarxiv%3A2610.26739%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.60%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · hep-ex, physics.ins-det&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">arxiv:2610.26739:hepml-v1</guid>
-      <category>hep-ex</category>
-      <category>physics.ins-det</category>
-      <category>track:hep_application</category>
-      <category>事件重建</category>
-      <category>位置分辨</category>
-      <category>探测器设计与优化</category>
-      <category>本底排除</category>
-      <category>模拟</category>
-      <pubDate>Mon, 19 Oct 2026 17:04:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Study of tau-neutrino production at the CERN SPS</title>
-      <link>https://inspirehep.net/literature/1748898</link>
-      <description>直接面向τ中微子产生截面测量与通量系统误差，属于实验中微子研究</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用核乳胶探测器测量CERN SPS质子束打靶产生的Ds介子微分产生截面，并通过双折线拓扑重建Ds→τ→X衰变，以降低τ中微子通量系统误差&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.95；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接面向τ中微子产生截面测量与通量系统误差，属于实验中微子研究&lt;/p&gt;&lt;p&gt;&lt;strong&gt;出版信息（来源记录）：&lt;/strong&gt;PoS ICHEP2018 (2019) 240&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (SISSA)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://inspirehep.net/literature/1748898"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://doi.org/10.22323/1.340.0240"&gt;DOI&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+DOI%3A10.22323%2F1.340.0240+Study+of+tau-neutrino+production+at+the+CERN+SPS&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BDOI%3A10.22323%2F1.340.0240%5D%28https%3A%2F%2Finspirehep.net%2Fliterature%2F1748898%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Adoi%3A10.22323%2F1.340.0240%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.95%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · inspire:Experiment-HEP&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">doi:10.22323/1.340.0240:hepml-v1</guid>
-      <category>inspire:Experiment-HEP</category>
-      <category>track:hep_application</category>
-      <category>截面测量</category>
-      <category>探测器校准与重建</category>
-      <category>粒子鉴别</category>
-      <category>系统误差处理</category>
-      <category>通量估计</category>
-      <pubDate>Tue, 13 Aug 2019 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>NA65 (DsTau) experiment: Tau neutrino production study at the CERN SPS</title>
-      <link>https://inspirehep.net/literature/1838747</link>
-      <description>直接报告中微子实验NA65的τ中微子产生测量，属实验通量与截面研究</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;用核乳胶测量D_s介子产生以研究τ中微子产生过程&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.93；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接报告中微子实验NA65的τ中微子产生测量，属实验通量与截面研究&lt;/p&gt;&lt;p&gt;&lt;strong&gt;出版信息（来源记录）：&lt;/strong&gt;J.Phys.Conf.Ser. 1690 (2020) 012174&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (IOP)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://inspirehep.net/literature/1838747"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://doi.org/10.1088/1742-6596/1690/1/012174"&gt;DOI&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+DOI%3A10.1088%2F1742-6596%2F1690%2F1%2F012174+NA65+%28DsTau%29+experiment%3A+Tau+neutrino+production+study+at+the+CERN+SPS&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BDOI%3A10.1088%2F1742-6596%2F1690%2F1%2F012174%5D%28https%3A%2F%2Finspirehep.net%2Fliterature%2F1838747%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Adoi%3A10.1088%2F1742-6596%2F1690%2F1%2F012174%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.93%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · inspire:Experiment-HEP&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">doi:10.1088/1742-6596/1690/1/012174:hepml-v1</guid>
-      <category>D_s介子产生测量</category>
-      <category>inspire:Experiment-HEP</category>
-      <category>track:hep_application</category>
-      <category>τ中微子截面测量</category>
-      <category>中微子通量预测</category>
-      <pubDate>Wed, 30 Dec 2020 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Experiment DsTau (NA65) - study of tau neutrino production at CERN SPS</title>
-      <link>https://inspirehep.net/literature/1859682</link>
-      <description>直接报告τ中微子产生截面测量实验，明确针对通量与系统误差，属实验研究中微子范畴</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;HEP 直接应用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;利用核乳胶探测器测量质子-核作用中D_s介子产生截面，以约束τ中微子通量并降低DONuT实验的系统误差&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.95；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接报告τ中微子产生截面测量实验，明确针对通量与系统误差，属实验研究中微子范畴&lt;/p&gt;&lt;p&gt;&lt;strong&gt;出版信息（来源记录）：&lt;/strong&gt;PoS ICHEP2020 (2021) 187&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (SISSA)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://inspirehep.net/literature/1859682"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://doi.org/10.22323/1.390.0187"&gt;DOI&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+DOI%3A10.22323%2F1.390.0187+Experiment+DsTau+%28NA65%29+-+study+of+tau+neutrino+production+at+CERN+SPS&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BDOI%3A10.22323%2F1.390.0187%5D%28https%3A%2F%2Finspirehep.net%2Fliterature%2F1859682%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Adoi%3A10.22323%2F1.390.0187%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9AHEP+%E7%9B%B4%E6%8E%A5%E5%BA%94%E7%94%A8%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.95%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · inspire:Experiment-HEP, inspire:Instrumentation&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">doi:10.22323/1.390.0187:hepml-v1</guid>
-      <category>inspire:Experiment-HEP</category>
-      <category>inspire:Instrumentation</category>
-      <category>track:hep_application</category>
-      <category>中微子通量</category>
-      <category>截截面测量</category>
-      <category>探测器重建</category>
-      <category>粲物理</category>
-      <category>系统误差</category>
-      <pubDate>Thu, 22 Apr 2021 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Study of tau neutrino production with nuclear emulsion at CERN-SPS</title>
-      <link>https://inspirehep.net/literature/2037380</link>
-      <description>直接报告中微子实验DONuT和DsTau/NA65的测量与试运行结果</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;栏目：&lt;/strong&gt;方法雷达&lt;/p&gt;&lt;p&gt;&lt;strong&gt;分析依据：&lt;/strong&gt;仅标题和摘要；未读取全文。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;方法：&lt;/strong&gt;核乳胶探测器测量Ds产生截面及τ中微子通量相关研究&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相关性：&lt;/strong&gt;0.95；&lt;strong&gt;证据等级：&lt;/strong&gt;direct&lt;/p&gt;&lt;p&gt;&lt;strong&gt;初筛理由：&lt;/strong&gt;直接报告中微子实验DONuT和DsTau/NA65的测量与试运行结果&lt;/p&gt;&lt;p&gt;&lt;strong&gt;出版信息（来源记录）：&lt;/strong&gt;J.Phys.Conf.Ser. 2156 (2021) 012149&lt;/p&gt;&lt;p&gt;&lt;strong&gt;摘要来源：&lt;/strong&gt;INSPIRE (IOP)&lt;/p&gt;&lt;p&gt;&lt;em&gt;本条目仅完成摘要级筛选。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://inspirehep.net/literature/2037380"&gt;INSPIRE 记录&lt;/a&gt; · &lt;a href="https://doi.org/10.1088/1742-6596/2156/1/012149"&gt;DOI&lt;/a&gt; · &lt;a href="https://github.com/quxnb/hepml-digest/issues/new?title=%5B%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%5D+DOI%3A10.1088%2F1742-6596%2F2156%2F1%2F012149+Study+of+tau+neutrino+production+with+nuclear+emulsion+at+CERN-SPS&amp;amp;body=%23%23+%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88%0A%0A-+%E8%AE%BA%E6%96%87%EF%BC%9A%5BDOI%3A10.1088%2F1742-6596%2F2156%2F1%2F012149%5D%28https%3A%2F%2Finspirehep.net%2Fliterature%2F2037380%29%0A-+%E8%AE%B0%E5%BD%95+ID%EF%BC%9Adoi%3A10.1088%2F1742-6596%2F2156%2F1%2F012149%0A-+%E5%88%86%E6%9E%90%E4%BE%9D%E6%8D%AE%EF%BC%9A%E4%BB%85%E6%A0%87%E9%A2%98%E5%92%8C%E6%91%98%E8%A6%81%EF%BC%8C%E6%9C%AA%E8%AF%BB%E5%8F%96%E5%85%A8%E6%96%87%0A-+%E6%A0%8F%E7%9B%AE%EF%BC%9A%E6%96%B9%E6%B3%95%E9%9B%B7%E8%BE%BE%0A-+%E5%BD%93%E5%89%8D%E7%9B%B8%E5%85%B3%E6%80%A7%EF%BC%9A0.95%0A-+%E5%BD%93%E5%89%8D%E8%AF%81%E6%8D%AE%E7%AD%89%E7%BA%A7%EF%BC%9Adirect%0A%0A%23%23+%E5%88%A4%E6%96%AD%0A%0A-+%5B+%5D+%E6%8E%A8%E8%8D%90%E4%BF%9D%E7%95%99%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E5%90%88%E7%90%86%0A-+%5B+%5D+HEP+%E6%98%A0%E5%B0%84%E8%BF%87%E5%BA%A6%E6%8E%A8%E6%B5%8B%0A-+%5B+%5D+%E5%BA%94%E7%A7%BB%E8%87%B3%E5%8F%A6%E4%B8%80%E4%B8%AA%E6%A0%8F%E7%9B%AE%0A-+%5B+%5D+%E5%BB%BA%E8%AE%AE%E7%B2%BE%E8%AF%BB%E5%85%A8%E6%96%87%0A%0A%23%23+%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E%0A%0A"&gt;提交反馈&lt;/a&gt; · &lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">doi:10.1088/1742-6596/2156/1/012149:hepml-v1</guid>
-      <category>track:method_radar</category>
-      <category>截面测量</category>
-      <category>探测器重建</category>
-      <category>通量不确定度</category>
-      <pubDate>Thu, 24 Feb 2022 09:51:54 +0000</pubDate>
     </item>
   </channel>
 </rss>
